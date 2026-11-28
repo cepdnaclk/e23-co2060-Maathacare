@@ -1,1981 +1,697 @@
-/* ==========================================
-   MAATHACARE HEALTHCARE HOMEPAGE
-   ========================================== */
 
-.mc-home {
-  --health-primary: #286F68;
-  --health-primary-dark: #18564F;
-  --health-heading: #203E42;
-  --health-text: #5D7075;
-  --health-muted: #7B8B90;
-  --health-background: #F5FAF8;
-  --health-rose: #B35E7C;
-  --health-rose-light: #FFF0F4;
-  --health-border: #DFEAE6;
+/* =========================================
+   MAATHACARE / EDITORIAL PROJECT PORTFOLIO
+   ========================================= */
 
+.mc-portfolio {
+  --pink: #cf578a;
+  --pink-dark: #a94370;
+  --purple: #9163a5;
+  --ink: #282633;
+  --body: #625f6b;
+  --muted: #908a96;
+  --line: #e9e3e8;
+  --blush: #fff1f6;
+  --lavender: #f3edf9;
+
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
   width: min(1200px, calc(100vw - 40px));
   max-width: none;
   margin: 0;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-
-  color: var(--health-heading);
-  font-family: inherit;
-  line-height: 1.65;
+  color: var(--ink);
 }
 
-.mc-home *,
-.mc-home *::before,
-.mc-home *::after {
+.mc-portfolio *,
+.mc-portfolio *::before,
+.mc-portfolio *::after {
   box-sizing: border-box;
 }
 
-.mc-home h1,
-.mc-home h2,
-.mc-home h3 {
-  color: var(--health-heading);
-  line-height: 1.2;
-}
-
-.mc-home p {
-  line-height: 1.8;
-}
-
-.mc-home img {
-  max-width: 100%;
-  height: auto;
-}
-
-.mc-home a {
-  text-decoration: none;
-}
-
-.mc-home a:focus-visible {
-  outline: 3px solid var(--health-primary);
-  outline-offset: 4px;
-}
-
-/* ------------------------------------------
-   COMMON ELEMENTS
-   ------------------------------------------ */
-
-.health-section {
-  padding: 88px 0;
-}
-
-.health-section-heading {
-  max-width: 730px;
-  margin: 0 auto 46px;
-  text-align: center;
-}
-
-.health-section-label {
-  display: inline-block;
-  color: var(--health-primary);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-}
-
-.health-section-heading h2 {
-  font-size: clamp(30px, 3.7vw, 46px);
-  letter-spacing: -1.4px;
-  margin: 14px 0 20px;
-}
-
-.health-section-heading h2 span {
-  color: var(--health-primary);
-}
-
-.health-section-heading p {
-  color: var(--health-text);
-  font-size: 16px;
-  margin: 0 auto;
-  max-width: 650px;
-}
-
-.health-section-action {
-  text-align: center;
-  margin-top: 36px;
-}
-
-/* ------------------------------------------
-   BUTTONS
-   ------------------------------------------ */
-
-.health-actions {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  flex-wrap: wrap;
-  margin-top: 30px;
-}
-
-.health-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-
-  min-height: 50px;
-  padding: 13px 23px;
-
-  border-radius: 12px;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.3;
-
-  transition:
-    transform .2s ease,
-    background-color .2s ease,
-    box-shadow .2s ease;
-}
-
-.health-btn:hover {
-  transform: translateY(-2px);
-}
-
-.health-btn-primary {
-  background: var(--health-primary);
-  color: #FFFFFF !important;
-  box-shadow: 0 6px 16px rgba(40,111,104,.13);
-}
-
-.health-btn-primary:hover {
-  background: var(--health-primary-dark);
-}
-
-.health-btn-secondary {
-  background: #FFFFFF;
-  color: var(--health-primary) !important;
-  border: 1px solid #B9D4CE;
-}
-
-.health-btn-light {
-  background: #FFFFFF;
-  color: var(--health-primary-dark) !important;
-}
-
-.health-btn-ghost {
-  background: transparent;
-  color: #FFFFFF !important;
-  border: 1px solid rgba(255,255,255,.65);
-}
-
-.health-text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--health-primary) !important;
-  font-size: 14px;
-  font-weight: 750;
-}
-
-.health-text-link:hover {
-  text-decoration: underline;
-}
-
-/* ------------------------------------------
-   HERO
-   ------------------------------------------ */
-
-.health-hero {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 55px;
-
-  min-height: 630px;
-  padding: 42px 25px 72px;
-  overflow: hidden;
-
-  background:
-    radial-gradient(
-      circle at 78% 34%,
-      #DFF3EB 0%,
-      transparent 39%
-    ),
-    linear-gradient(
-      120deg,
-      #FFFFFF 25%,
-      #F2F9F5 100%
-    );
-
-  border-radius: 28px;
-}
-
-.health-hero-copy {
-  position: relative;
-  z-index: 2;
-}
-
-.health-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-
-  padding: 9px 13px;
-  background: #E8F5EF;
-  border: 1px solid #CFE5DC;
-  border-radius: 40px;
-
-  color: #276E62;
-  font-weight: 750;
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-
-.health-status-dot,
-.health-small-dot {
-  display: inline-block;
-  background: #3D9A80;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-}
-
-.health-hero h1 {
-  font-size: clamp(40px, 4.4vw, 64px);
-  line-height: 1.09;
-  letter-spacing: -2.5px;
-  margin: 26px 0 22px;
-  font-weight: 800;
-}
-
-.health-hero h1 span {
-  display: block;
-  color: var(--health-primary);
-}
-
-.health-hero-description {
-  color: #465F65;
-  font-size: 18px;
-  line-height: 1.8;
-  max-width: 550px;
-}
-
-.health-hero-support {
-  font-size: 14px;
-  color: var(--health-muted);
-  max-width: 520px;
-}
-
-.health-hero-footer {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  flex-wrap: wrap;
-
-  margin-top: 44px;
-  padding-top: 20px;
-
-  color: var(--health-muted);
-  border-top: 1px solid #DDE9E3;
-  font-size: 12px;
-}
-
-.health-dot-separator {
-  color: #A8B9B1;
-}
-
-/* Hero visual */
-
-.health-hero-visual {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  min-height: 540px;
-}
-
-.health-visual-glow {
-  position: absolute;
-  width: 440px;
-  height: 440px;
-  max-width: 100%;
-  border-radius: 50%;
-  background: #DEEEE7;
-}
-
-.health-hero-visual-label {
-  position: absolute;
-  top: 12px;
-  right: 5px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-
-  background: #FFFFFF;
-  border: 1px solid #DEEBE5;
-  border-radius: 30px;
-  padding: 9px 13px;
-
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  color: var(--health-primary);
-  z-index: 3;
-}
-
-.health-hero-phone,
-.health-device-phone {
-  position: relative;
-  background: #222B30;
-  border: 8px solid #222B30;
-  border-radius: 36px;
-
-  box-shadow:
-    0 25px 60px rgba(30,58,55,.23);
-
-  overflow: hidden;
-}
-
-.health-hero-phone {
-  width: 265px;
-  max-width: 70%;
-  z-index: 2;
-  transform: rotate(-5deg);
-}
-
-.health-hero-phone img,
-.health-device-phone img {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0 !important;
-  border-radius: 26px;
-  box-shadow: none !important;
-}
-
-.health-phone-camera,
-.health-device-notch {
-  position: absolute;
-  top: 5px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 65px;
-  height: 14px;
-  border-radius: 0 0 12px 12px;
-  background: #222B30;
-  z-index: 3;
-}
-
-.health-floating-card {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 13px 17px;
-
-  background: #FFFFFF;
-  border: 1px solid #DFEBE5;
-  border-radius: 15px;
-
-  box-shadow:
-    0 12px 34px rgba(39,67,58,.1);
-
-  z-index: 4;
-}
-
-.health-floating-card strong {
-  display: block;
-  font-size: 13px;
-  color: var(--health-heading);
-}
-
-.health-floating-card small {
-  display: block;
-  font-size: 11px;
-  color: var(--health-muted);
-}
-
-.health-floating-icon {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: #E6F4EE;
-  color: var(--health-primary);
-  font-weight: 800;
-  font-size: 12px;
-}
-
-.health-float-top {
-  top: 23%;
-  left: 0;
-}
-
-.health-float-bottom {
-  bottom: 17%;
-  right: 0;
-}
-
-/* ------------------------------------------
-   PURPOSE
-   ------------------------------------------ */
-
-.health-purpose-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.health-purpose-card {
-  padding: 32px;
-  border: 1px solid var(--health-border);
-  border-radius: 18px;
-  background: #FFFFFF;
-}
-
-.health-purpose-number {
-  font-size: 12px;
-  font-weight: 800;
-  color: var(--health-rose);
-  margin-bottom: 20px;
-}
-
-.health-purpose-card h3 {
-  font-size: 20px;
-  margin: 0 0 14px;
-}
-
-.health-purpose-card p {
-  color: var(--health-text);
-  font-size: 14px;
-  margin: 0;
-}
-
-/* ------------------------------------------
-   CARE ECOSYSTEM
-   ------------------------------------------ */
-
-.health-care-section {
-  background: #F3F8F5;
-  border-radius: 28px;
-  padding: 70px 38px;
-}
-
-.health-ecosystem {
-  display: grid;
-  grid-template-columns:
-    minmax(0,1fr) 28px
-    minmax(0,1fr) 28px
-    minmax(0,1fr);
-  gap: 12px;
-  align-items: center;
-}
-
-.health-ecosystem-card {
-  background: #FFFFFF;
-  padding: 26px 20px;
-  border-radius: 18px;
-  border: 1px solid #DDEAE3;
-  text-align: center;
-  min-height: 250px;
-}
-
-.health-ecosystem-center {
-  border-color: #A3D0C1;
-  box-shadow: 0 8px 28px rgba(40,111,104,.08);
-}
-
-.health-ecosystem-symbol {
-  display: grid;
-  place-items: center;
-  margin: 0 auto 16px;
-
-  height: 50px;
-  width: 50px;
-
-  border-radius: 16px;
-  background: #E6F3ED;
-  color: var(--health-primary);
-  font-weight: 800;
-}
-
-.health-ecosystem-card h3 {
-  font-size: 18px;
-  margin: 0 0 12px;
-}
-
-.health-ecosystem-card p {
-  color: var(--health-text);
-  font-size: 13px;
-}
-
-.health-ecosystem-card a {
-  color: var(--health-primary);
-  font-weight: 700;
-  font-size: 12px;
-}
-
-.health-ecosystem-connection {
-  text-align: center;
-  color: var(--health-primary);
-  font-size: 25px;
-  font-weight: 700;
-}
-
-.health-ecosystem-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  max-width: 750px;
-  margin: 30px auto 0;
-  padding: 17px 20px;
-
-  border: 1px solid #D7E6DE;
-  border-radius: 12px;
-  background: #FFFFFF;
-}
-
-.health-note-mark {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: #E5F2EC;
-  color: var(--health-primary);
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.health-ecosystem-note p {
-  color: var(--health-text);
-  font-size: 12px;
-  margin: 0;
-}
-
-/* ------------------------------------------
-   APPLICATION SHOWCASE
-   ------------------------------------------ */
-
-.health-product-panel {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 30px;
-
-  margin-bottom: 28px;
-  padding: 34px;
-
-  background: #F7FAF8;
-  border: 1px solid #E2EBE7;
-  border-radius: 24px;
-}
-
-.health-product-copy {
-  padding: 20px;
-}
-
-.health-product-category {
-  display: inline-block;
-  color: var(--health-rose);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-}
-
-.health-product-copy h3,
-.health-admin-copy h3 {
-  margin: 18px 0 18px;
-  font-size: clamp(25px, 2.7vw, 36px);
-  letter-spacing: -0.7px;
-}
-
-.health-product-copy p,
-.health-admin-copy p {
-  color: var(--health-text);
-  font-size: 15px;
-}
-
-.health-check-list {
-  list-style: none;
-  padding: 0 !important;
-  margin: 25px 0 !important;
-}
-
-.health-check-list li {
-  position: relative;
-  color: #405B5B;
-  font-size: 14px;
-  padding: 7px 0 7px 30px;
-}
-
-.health-check-list li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  top: 8px;
-
-  display: grid;
-  place-items: center;
-  background: #DFF1E9;
-  color: var(--health-primary);
-  border-radius: 50%;
-
-  width: 19px;
-  height: 19px;
-  font-size: 11px;
-  font-weight: 800;
-}
-
-.health-product-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  min-height: 440px;
-  border-radius: 20px;
-  overflow: hidden;
-}
-
-.health-mother-bg {
-  background:
-    radial-gradient(circle, #F2DDE5, #F7EDF0);
-}
-
-.health-phm-bg {
-  background:
-    radial-gradient(circle, #D4EDE3, #EAF6F0);
-}
-
-.health-device-phone {
-  width: 220px;
-  max-width: 80%;
-}
-
-.health-product-reverse .health-product-copy {
-  order: 2;
-}
-
-.health-product-reverse .health-product-visual {
-  order: 1;
-}
-
-/* Admin showcase */
-
-.health-admin-panel {
-  display: grid;
-  grid-template-columns: .75fr 1.25fr;
-  align-items: center;
-  gap: 30px;
-
-  border-radius: 24px;
-  border: 1px solid #E2E9ED;
-  background: #F1F6F8;
-  padding: 44px 32px;
-}
-
-.health-admin-copy {
-  padding: 12px;
-}
-
-.health-browser {
-  min-width: 0;
-  background: #FFFFFF;
-  border: 1px solid #CAD7DC;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 15px 40px rgba(35,63,71,.13);
-}
-
-.health-browser-toolbar {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 11px 14px;
-  background: #E9F0F3;
-  border-bottom: 1px solid #D7E2E7;
-}
-
-.health-browser-dots {
-  display: flex;
-  gap: 5px;
-}
-
-.health-browser-dots i {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #A9BBC2;
-}
-
-.health-browser-toolbar span {
-  flex: 1;
-  color: #6F8289;
-  text-align: center;
-  font-size: 11px;
-}
-
-.health-browser img {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin: 0 !important;
-  border-radius: 0;
-  box-shadow: none !important;
-}
-
-/* ------------------------------------------
-   FEATURES
-   ------------------------------------------ */
-
-.health-feature-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.health-feature-card {
-  padding: 30px;
-  background: #FFFFFF;
-  border: 1px solid var(--health-border);
-  border-radius: 18px;
-
-  transition:
-    transform .2s ease,
-    box-shadow .2s ease;
-}
-
-.health-feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 26px rgba(30,73,65,.08);
-}
-
-.health-feature-number {
-  display: inline-block;
-  color: var(--health-primary);
-  font-size: 12px;
-  font-weight: 800;
-  margin-bottom: 16px;
-}
-
-.health-feature-card h3 {
-  font-size: 19px;
-  margin: 0 0 12px;
-}
-
-.health-feature-card p {
-  font-size: 14px;
-  color: var(--health-text);
-  margin: 0;
-}
-
-/* ------------------------------------------
-   ARCHITECTURE
-   ------------------------------------------ */
-
-.health-architecture {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  align-items: center;
-  gap: 45px;
-
-  background: #F4F9F7;
-  padding: 55px 40px;
-  border-radius: 25px;
-}
-
-.health-architecture-content h2 {
-  font-size: clamp(27px, 3vw, 40px);
-  margin: 17px 0;
-}
-
-.health-architecture-content p {
-  color: var(--health-text);
-  font-size: 15px;
-}
-
-.health-tech-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 24px 0;
-}
-
-.health-tech-tags span {
-  border: 1px solid #D4E5DE;
-  border-radius: 30px;
-  background: #FFFFFF;
-  color: #456961;
-
-  padding: 7px 12px;
-  font-size: 12px;
-  font-weight: 650;
-}
-
-.health-architecture-visual {
-  padding: 16px;
-  border-radius: 18px;
-  background: #FFFFFF;
-  border: 1px solid #DEE9E5;
-  box-shadow: 0 9px 25px rgba(35,60,54,.06);
-}
-
-.health-architecture-visual img {
-  width: 100%;
-  display: block;
-  margin: 0 !important;
-  border-radius: 10px;
-  box-shadow: none !important;
-}
-
-/* ------------------------------------------
-   DOCUMENTATION RESOURCES
-   ------------------------------------------ */
-
-.health-resource-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.health-resource-card {
-  display: block;
-  padding: 28px;
-  border: 1px solid var(--health-border);
-  border-radius: 18px;
-  background: #FFFFFF;
-
-  transition:
-    background .2s ease,
-    transform .2s ease;
-}
-
-.health-resource-card:hover {
-  transform: translateY(-3px);
-  background: #F5FAF7;
-}
-
-.health-resource-card > span {
-  color: var(--health-rose);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.3px;
-}
-
-.health-resource-card h3 {
-  margin: 16px 0 10px;
-  font-size: 21px;
-}
-
-.health-resource-card p {
-  color: var(--health-text);
-  font-size: 14px;
-}
-
-.health-resource-card strong {
-  display: inline-block;
-  margin-top: 10px;
-  color: var(--health-primary);
-  font-size: 13px;
-}
-
-/* ------------------------------------------
-   FUTURE ROADMAP
-   ------------------------------------------ */
-
-.health-future {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 35px;
-
-  margin: 10px 0 50px;
-  padding: 40px;
-
-  border-radius: 22px;
-  border: 1px solid #E6EBE7;
-  background: #FAFBF9;
-}
-
-.health-future > div {
-  max-width: 720px;
-}
-
-.health-future h2 {
-  margin: 15px 0;
-  font-size: clamp(24px, 2.8vw, 36px);
-}
-
-.health-future p {
-  color: var(--health-text);
-  font-size: 15px;
-}
-
-.health-future small {
-  color: var(--health-muted);
-  font-size: 12px;
-}
-
-/* ------------------------------------------
-   FINAL CALL TO ACTION
-   ------------------------------------------ */
-
-.health-final {
-  padding: 70px 38px;
-  border-radius: 26px;
-  text-align: center;
-
-  background:
-    linear-gradient(130deg, #1B605A, #31847A);
-}
-
-.health-final .health-section-label {
-  color: #D1EEE6;
-}
-
-.health-final h2 {
-  max-width: 700px;
-  margin: 16px auto;
-  color: #FFFFFF !important;
-  font-size: clamp(30px, 3.4vw, 44px);
-}
-
-.health-final p {
-  color: #E2F2ED;
-  max-width: 570px;
-  margin: 0 auto;
-}
-
-.health-final .health-actions {
-  justify-content: center;
-}
-
-/* ------------------------------------------
-   RESPONSIVE
-   ------------------------------------------ */
-
-@media (max-width: 1050px) {
-
-  .health-hero {
-    gap: 24px;
-  }
-
-  .health-hero h1 {
-    font-size: 44px;
-  }
-
-  .health-floating-card {
-    padding: 10px;
-  }
-
-  .health-ecosystem {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .health-ecosystem-connection {
-    display: none;
-  }
-
-  .health-product-panel {
-    grid-template-columns: 1fr 1fr;
-  }
-
-}
-
-@media (max-width: 800px) {
-
-  .health-hero,
-  .health-product-panel,
-  .health-admin-panel,
-  .health-architecture {
-    grid-template-columns: 1fr;
-  }
-
-  .health-hero {
-    padding: 40px 24px;
-  }
-
-  .health-hero-visual {
-    min-height: 480px;
-  }
-
-  .health-hero h1 {
-    font-size: clamp(36px, 6vw, 52px);
-  }
-
-  .health-purpose-grid,
-  .health-feature-grid,
-  .health-resource-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .health-product-reverse .health-product-copy,
-  .health-product-reverse .health-product-visual {
-    order: initial;
-  }
-
-  .health-future {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-}
-
-@media (max-width: 600px) {
-
-  .mc-home {
-    width: calc(100vw - 24px);
-  }
-
-  .health-section {
-    padding: 56px 0;
-  }
-
-  .health-hero {
-    padding: 34px 20px;
-    border-radius: 18px;
-  }
-
-  .health-hero h1 {
-    font-size: 37px;
-    letter-spacing: -1.5px;
-  }
-
-  .health-hero-description {
-    font-size: 16px;
-  }
-
-  .health-hero-visual {
-    min-height: 390px;
-  }
-
-  .health-visual-glow {
-    width: 310px;
-    height: 310px;
-  }
-
-  .health-hero-phone {
-    width: 200px;
-  }
-
-  .health-floating-card {
-    max-width: 150px;
-  }
-
-  .health-floating-card strong {
-    font-size: 11px;
-  }
-
-  .health-floating-card small {
-    font-size: 10px;
-  }
-
-  .health-section-heading h2 {
-    font-size: 30px;
-  }
-
-  .health-purpose-grid,
-  .health-feature-grid,
-  .health-resource-grid,
-  .health-ecosystem {
-    grid-template-columns: 1fr;
-  }
-
-  .health-care-section {
-    padding: 45px 18px;
-  }
-
-  .health-ecosystem-card {
-    min-height: 0;
-  }
-
-  .health-product-panel,
-  .health-admin-panel,
-  .health-architecture {
-    padding: 24px;
-  }
-
-  .health-product-copy {
-    padding: 0;
-  }
-
-  .health-product-visual {
-    min-height: 370px;
-  }
-
-  .health-device-phone {
-    width: 190px;
-  }
-
-  .health-architecture {
-    gap: 25px;
-  }
-
-  .health-future {
-    padding: 25px;
-  }
-
-  .health-final {
-    padding: 50px 22px;
-  }
-
-  .health-actions {
-    align-items: stretch;
-  }
-
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .health-btn,
-  .health-feature-card,
-  .health-resource-card {
-    transition: none;
-  }
-}
-
-/* ============================================
-   MAATHACARE PROJECT CASE STUDY
-   Homepage Styles
-   ============================================ */
-
-.mc-case-study {
-  --mc-pink: #cf5688;
-  --mc-pink-dark: #aa3f70;
-  --mc-purple: #9060a4;
-  --mc-ink: #29313d;
-  --mc-body: #5d6470;
-  --mc-muted: #818793;
-  --mc-line: #ebe5e9;
-  --mc-blush: #fff4f8;
-  --mc-lilac: #f6f1fa;
-  --mc-white: #ffffff;
-
-  width: min(1180px, calc(100vw - 40px));
-  max-width: none;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  margin: 0;
-  color: var(--mc-ink);
-  font-family: inherit;
-  line-height: 1.7;
-}
-
-.mc-case-study *,
-.mc-case-study *::before,
-.mc-case-study *::after {
-  box-sizing: border-box;
-}
-
-.mc-case-study h1,
-.mc-case-study h2,
-.mc-case-study h3 {
-  color: var(--mc-ink);
-  line-height: 1.2;
-  letter-spacing: -0.025em;
-}
-
-.mc-case-study p {
+.mc-portfolio h1,
+.mc-portfolio h2,
+.mc-portfolio h3 {
+  color: var(--ink);
+  letter-spacing: -0.04em;
+  line-height: 1.14;
+}
+
+.mc-portfolio p {
+  color: var(--body);
   line-height: 1.75;
 }
 
-.mc-case-study img {
+.mc-portfolio img {
+  display: block;
   max-width: 100%;
   height: auto;
-}
-
-.mc-case-study a {
-  text-decoration: none;
-}
-
-.mc-case-study a:focus-visible {
-  outline: 3px solid var(--mc-pink-dark);
-  outline-offset: 4px;
-}
-
-.mc-case-study em {
-  font-style: normal;
-  color: var(--mc-pink-dark);
-}
-
-/* ============================================
-   COMMON SECTIONS
-   ============================================ */
-
-.case-section {
-  padding: 90px 0;
-}
-
-.case-section-index {
-  margin-bottom: 35px;
-  border-top: 1px solid var(--mc-line);
-  padding-top: 18px;
-}
-
-.case-section-index span {
-  color: var(--mc-pink-dark);
-  font-size: 11px;
-  font-weight: 750;
-  letter-spacing: 1.4px;
-}
-
-.case-section-heading {
-  max-width: 720px;
-  margin-bottom: 45px;
-}
-
-.case-section-heading h2 {
-  font-size: clamp(32px, 3.7vw, 50px);
-  margin: 0 0 20px;
-  font-weight: 750;
-}
-
-.case-section-heading p {
-  color: var(--mc-body);
-  font-size: 17px;
-  max-width: 620px;
-}
-
-.case-kicker {
-  color: var(--mc-pink-dark);
-  font-size: 11px;
-  font-weight: 750;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-/* ============================================
-   BUTTONS
-   ============================================ */
-
-.case-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 13px;
-  margin-top: 28px;
-}
-
-.case-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  min-height: 49px;
-  padding: 12px 22px;
-  border-radius: 9px;
-  font-size: 14px;
-  font-weight: 700;
-  transition: background-color .2s ease,
-              transform .2s ease;
-}
-
-.case-button:hover {
-  transform: translateY(-2px);
-}
-
-.case-button-primary {
-  background: var(--mc-pink-dark);
-  color: white !important;
-}
-
-.case-button-primary:hover {
-  background: #8d315c;
-}
-
-.case-button-outline {
-  background: white;
-  color: var(--mc-pink-dark) !important;
-  border: 1px solid #e4c4d2;
-}
-
-.case-button-outline:hover {
-  background: var(--mc-blush);
-}
-
-.case-text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--mc-pink-dark) !important;
-  font-size: 14px;
-  font-weight: 750;
-  margin-top: 20px;
-}
-
-.case-text-link:hover {
-  text-decoration: underline;
-}
-
-/* ============================================
-   HERO
-   ============================================ */
-
-.case-hero {
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 60px;
-  align-items: center;
-  min-height: 630px;
-  padding: 50px 0 70px;
-}
-
-.case-hero-copy {
-  padding: 20px 0;
-}
-
-.case-hero h1 {
-  font-size: clamp(44px, 5.2vw, 76px);
-  font-weight: 780;
-  line-height: 1.08;
-  letter-spacing: -0.055em;
-  margin: 26px 0;
-}
-
-.case-hero h1 em {
-  display: block;
-}
-
-.case-hero-lead {
-  max-width: 570px;
-  font-size: 18px;
-  color: var(--mc-body);
-}
-
-.case-hero-details {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 46px;
-}
-
-.case-hero-details span {
-  font-size: 12px;
-  font-weight: 600;
-  color: #7a6073;
-  background: #fbf2f6;
-  padding: 7px 13px;
-  border-radius: 25px;
-}
-
-.case-hero-product {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 540px;
-}
-
-.case-hero-backdrop {
-  position: absolute;
-  inset: 9% 5%;
-  border-radius: 50% 45% 47% 53%;
-  background:
-    radial-gradient(circle at 30% 35%,
-      #f7d6e4 0%,
-      #f7eaf3 52%,
-      #f2eaf9 100%);
-}
-
-.case-hero-device,
-.case-phone-frame {
-  position: relative;
-  width: 250px;
-  max-width: 75%;
-  border: 8px solid #252831;
-  border-radius: 34px;
-  background: #252831;
-  box-shadow: 0 24px 55px rgba(41, 35, 50, .2);
-  overflow: hidden;
-  z-index: 1;
-}
-
-.case-hero-device {
-  transform: rotate(-5deg);
-}
-
-.case-hero-device img,
-.case-phone-frame img {
-  display: block;
-  width: 100%;
-  height: auto;
   margin: 0 !important;
-  border-radius: 24px;
   box-shadow: none !important;
 }
 
-.case-hero-side-note {
-  position: absolute;
-  right: 0;
-  bottom: 11%;
+.mc-portfolio a {
+  text-decoration: none;
+}
+
+.mc-portfolio a:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 4px;
+}
+
+.mc-portfolio em {
+  color: var(--pink-dark);
+  font-style: normal;
+}
+
+/* Common elements */
+
+.portfolio-section {
+  padding: 90px 0;
+}
+
+.portfolio-section-label {
   display: flex;
-  align-items: flex-start;
+  gap: 18px;
+  align-items: center;
+  padding-top: 17px;
+  margin-bottom: 38px;
+  border-top: 1px solid var(--line);
+  color: var(--pink-dark);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.portfolio-section-heading {
+  margin-bottom: 42px;
+  max-width: 680px;
+}
+
+.portfolio-section-heading h2 {
+  font-size: clamp(35px, 4.2vw, 55px);
+  margin: 0 0 20px;
+}
+
+.portfolio-section-heading p {
+  font-size: 16px;
+  max-width: 580px;
+}
+
+.portfolio-eyebrow,
+.portfolio-small-label {
+  color: var(--pink-dark);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+/* Hero */
+
+.portfolio-hero {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 50px;
+  align-items: center;
+  min-height: 620px;
+  padding: 50px 0 70px;
+}
+
+.portfolio-hero h1 {
+  font-size: clamp(43px, 5.6vw, 74px);
+  margin: 24px 0;
+  font-weight: 780;
+}
+
+.portfolio-hero h1 span {
+  color: var(--pink-dark);
+}
+
+.portfolio-lead {
+  max-width: 540px;
+  font-size: 18px;
+}
+
+.portfolio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.portfolio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 50px;
+  padding: 13px 21px;
+  background: var(--pink-dark);
+  color: white !important;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color .2s ease;
+}
+
+.portfolio-btn:hover {
+  background: #8d315b;
+}
+
+.portfolio-text-btn {
+  display: inline-flex;
+  gap: 13px;
+  color: var(--ink) !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.portfolio-text-btn:hover {
+  color: var(--pink-dark) !important;
+}
+
+.portfolio-hero-note {
+  margin-top: 54px;
+  font-size: 10px;
+  color: var(--muted) !important;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.portfolio-hero-visual {
+  position: relative;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-hero-background {
+  position: absolute;
+  inset: 5%;
+  background: #f7e9f0;
+  border-radius: 48% 52% 46% 54%;
+}
+
+.portfolio-phone,
+.portfolio-screen-mobile {
+  position: relative;
+  width: 240px;
+  max-width: 75%;
+  padding: 7px;
+  background: #292832;
+  border-radius: 32px;
+  box-shadow: 0 24px 50px rgba(46,34,48,.18);
+  overflow: hidden;
+}
+
+.portfolio-phone img,
+.portfolio-screen-mobile img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+.portfolio-hero-caption {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  bottom: 5px;
+  display: flex;
+  justify-content: space-between;
   gap: 12px;
-  padding: 15px 18px;
-  background: white;
-  border: 1px solid var(--mc-line);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(40, 30, 50, .07);
-  z-index: 2;
-  font-size: 12px;
-  font-weight: 650;
-  color: var(--mc-body);
+  color: #9d7186;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1px;
 }
 
-.case-mini-line {
-  height: 27px;
-  width: 3px;
-  border-radius: 4px;
-  background: var(--mc-pink);
-}
+/* The idea */
 
-/* ============================================
-   PROJECT STORY
-   ============================================ */
-
-.case-story-layout {
+.portfolio-about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 65px;
+  gap: 70px;
 }
 
-.case-story-heading h2 {
-  font-size: clamp(33px, 3.6vw, 48px);
+.portfolio-about h2 {
+  font-size: clamp(35px, 4vw, 51px);
   margin: 0;
 }
 
-.case-story-content {
-  max-width: 560px;
-}
-
-.case-story-content p {
-  color: var(--mc-body);
+.portfolio-about-copy p {
   font-size: 16px;
   margin: 0 0 20px;
 }
 
-.case-story-content strong {
-  color: var(--mc-ink);
+.portfolio-large-text {
+  color: var(--ink) !important;
+  font-size: 21px !important;
+  font-weight: 550;
 }
 
-/* ============================================
-   WORKFLOW
-   ============================================ */
+/* App showcase */
 
-.case-workflow {
-  padding: 75px 38px;
-  background: #fcf8fa;
-  border-radius: 20px;
-}
-
-.case-workflow-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.case-workflow-card {
-  padding: 30px 26px;
-  background: white;
-  border: 1px solid #efe3e9;
-  border-radius: 13px;
-}
-
-.case-workflow-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  color: #ac708d;
-  font-size: 10px;
-  font-weight: 750;
-  letter-spacing: 1px;
-}
-
-.case-workflow-icon {
-  display: grid;
-  place-items: center;
-  width: 76px;
-  height: 76px;
-  margin: 30px 0 24px;
-  border-radius: 50%;
-  background: #fff0f6;
-  color: var(--mc-pink-dark);
-}
-
-.case-workflow-icon svg {
-  width: 45px;
-  height: 45px;
-}
-
-.case-workflow-card h3 {
-  font-size: 20px;
-  margin: 0 0 13px;
-}
-
-.case-workflow-card p {
-  color: var(--mc-body);
-  font-size: 14px;
-  margin: 0;
-}
-
-.case-workflow-caption {
-  color: var(--mc-muted);
-  font-size: 12px;
-  margin: 25px 0 0;
-  text-align: center;
-}
-
-/* ============================================
-   APPLICATION SHOWCASE
-   ============================================ */
-
-.case-product {
+.portfolio-feature {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 35px;
   align-items: center;
-  gap: 30px;
-  padding: 40px;
-  margin-bottom: 28px;
-  border-radius: 18px;
-  background: #fff4f8;
+  min-height: 530px;
+  margin-bottom: 25px;
+  padding: 42px;
+  border-radius: 13px;
+  overflow: hidden;
 }
 
-.case-product-phm {
-  background: #f6f0fa;
+.portfolio-mother {
+  background: #fbe9f0;
 }
 
-.case-product-copy {
-  padding: 15px;
+.portfolio-phm {
+  background: #f0e9f6;
 }
 
-.case-product-label {
-  color: var(--mc-pink-dark);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.3px;
+.portfolio-feature-copy {
+  padding: 10px;
 }
 
-.case-product-copy h3 {
-  font-size: clamp(28px, 3vw, 42px);
-  margin: 19px 0;
-  max-width: 450px;
+.portfolio-feature h3,
+.portfolio-admin h3 {
+  font-size: clamp(29px, 3.2vw, 43px);
+  margin: 20px 0;
 }
 
-.case-product-copy p {
-  color: var(--mc-body);
+.portfolio-feature-copy p,
+.portfolio-admin-copy p {
+  max-width: 460px;
   font-size: 15px;
-  max-width: 450px;
 }
 
-.case-feature-lines {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 18px;
-  margin-top: 27px;
+.portfolio-feature-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 27px 0 13px;
 }
 
-.case-feature-lines span {
-  border-top: 1px solid #e7cbd9;
-  padding-top: 10px;
-  color: #6a5061;
-  font-size: 13px;
+.portfolio-feature-tags span {
+  padding: 8px 11px;
+  border: 1px solid rgba(145, 92, 120, .23);
+  border-radius: 5px;
+  color: #745166;
+  font-size: 12px;
   font-weight: 650;
 }
 
-.case-product-art {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  min-height: 440px;
+.portfolio-feature-link {
+  display: inline-flex;
+  gap: 15px;
+  margin-top: 20px;
+  color: var(--pink-dark) !important;
+  font-size: 14px;
+  font-weight: 750;
 }
 
-.case-image-caption {
-  color: #9b7187;
+.portfolio-feature-link:hover {
+  text-decoration: underline;
+}
+
+.portfolio-feature-visual {
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.portfolio-screen-mobile {
+  width: 225px;
+}
+
+.portfolio-image-label {
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 1px;
+  color: #967588;
 }
 
-.case-product-phm .case-product-copy {
+.portfolio-phm .portfolio-feature-copy {
   order: 2;
 }
 
-.case-product-phm .case-product-art {
+.portfolio-phm .portfolio-feature-visual {
   order: 1;
 }
 
-/* ============================================
-   ADMIN PORTAL
-   ============================================ */
+/* Admin portal */
 
-.case-admin-product {
+.portfolio-admin {
   display: grid;
   grid-template-columns: .75fr 1.25fr;
   align-items: center;
   gap: 35px;
   padding: 40px;
-  border: 1px solid #e7e5ee;
-  border-radius: 18px;
-  background: #f8f7fa;
+  background: #f7f6fa;
+  border-radius: 13px;
 }
 
-.case-admin-copy h3 {
-  font-size: clamp(26px, 2.8vw, 38px);
-  margin: 18px 0;
-}
-
-.case-admin-copy p {
-  color: var(--mc-body);
-  font-size: 15px;
-}
-
-.case-browser {
+.portfolio-browser {
   min-width: 0;
-  border: 1px solid #d9d8e0;
-  border-radius: 11px;
   overflow: hidden;
   background: white;
-  box-shadow: 0 13px 35px rgba(42, 38, 50, .12);
+  border: 1px solid #dad6e0;
+  border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(48,38,55,.10);
 }
 
-.case-browser-top {
+.portfolio-browser-bar {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 10px 14px;
-  background: #eeedf2;
-  border-bottom: 1px solid #dddce4;
+  gap: 15px;
+  padding: 11px 15px;
+  background: #efedf3;
+  font-size: 11px;
+  color: #817c89;
 }
 
-.case-browser-dots {
+.portfolio-browser-dots {
   display: flex;
   gap: 5px;
 }
 
-.case-browser-dots i {
+.portfolio-browser-dots i {
   display: block;
   width: 8px;
   height: 8px;
+  background: #bdb8c4;
   border-radius: 50%;
-  background: #b9b7c4;
 }
 
-.case-browser-title {
+.portfolio-browser-bar > span:last-child {
   flex: 1;
-  font-size: 11px;
   text-align: center;
-  color: #7d7c89;
 }
 
-.case-browser img {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0 !important;
-  box-shadow: none !important;
-  border-radius: 0;
+/* Connected care */
+
+.portfolio-connect {
+  background: #fcf8fa;
+  padding: 75px 40px;
+  border-radius: 13px;
 }
 
-/* ============================================
-   ENGINEERING SECTION
-   ============================================ */
+.portfolio-connect-heading {
+  max-width: 680px;
+}
 
-.case-engineering-layout {
+.portfolio-connect-heading h2 {
+  font-size: clamp(35px, 4.2vw, 54px);
+  margin: 0 0 18px;
+}
+
+.portfolio-connect-heading p {
+  font-size: 16px;
+}
+
+.portfolio-care-flow {
   display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 50px;
+  grid-template-columns: 1fr 45px 1fr 45px 1fr;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+}
+
+.portfolio-care-person {
+  text-align: center;
+}
+
+.portfolio-care-icon {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  background: #f3e1ea;
+  color: var(--pink-dark);
+}
+
+.portfolio-care-icon svg {
+  width: 50px;
+  height: 50px;
+}
+
+.platform-icon {
+  background: #e7daee;
+  color: var(--purple);
+}
+
+.portfolio-care-person h3 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.portfolio-care-person p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.portfolio-care-arrow {
+  font-size: 29px;
+  text-align: center;
+  color: var(--purple);
+}
+
+.portfolio-flow-note {
+  margin: 40px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted) !important;
+}
+
+/* Technical section */
+
+.portfolio-build-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 55px;
   align-items: center;
 }
 
-.case-engineering-copy h2 {
-  font-size: clamp(30px, 3.4vw, 45px);
-  margin: 0 0 22px;
+.portfolio-build-image {
+  background: #f8f6fa;
+  padding: 25px;
+  border-radius: 12px;
 }
 
-.case-engineering-copy p {
-  color: var(--mc-body);
+.portfolio-build-image img {
+  width: 100%;
+}
+
+.portfolio-build-copy h2 {
+  font-size: clamp(33px, 3.8vw, 50px);
+  margin: 0 0 20px;
+}
+
+.portfolio-build-copy p {
   font-size: 15px;
 }
 
-.case-tech-stack {
+.portfolio-tech-list {
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
-  margin: 27px 0 10px;
+  margin: 25px 0;
 }
 
-.case-tech-stack span {
+.portfolio-tech-list span {
   padding: 7px 12px;
-  border: 1px solid var(--mc-line);
-  border-radius: 6px;
-  color: #6f6272;
+  background: #f7f2f7;
+  border-radius: 5px;
   font-size: 12px;
+  color: #745e71;
+}
+
+/* Documentation links */
+
+.portfolio-doc-links {
+  border-top: 1px solid var(--line);
+}
+
+.portfolio-doc-links a {
+  display: grid;
+  grid-template-columns: 65px 1fr 40px;
+  align-items: center;
+  gap: 15px;
+  min-height: 85px;
+  padding: 19px 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink) !important;
+  transition: background-color .2s ease;
+}
+
+.portfolio-doc-links a:hover {
+  background: #fff6fa;
+}
+
+.portfolio-doc-links a > span:first-child {
+  color: var(--pink);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.portfolio-doc-links strong {
+  font-size: clamp(18px, 2vw, 25px);
   font-weight: 650;
 }
 
-.case-engineering-visual {
-  border: 1px solid var(--mc-line);
+.portfolio-doc-arrow {
+  color: var(--pink-dark);
+  font-size: 24px;
+}
+
+/* Ending */
+
+.portfolio-ending {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding: 60px 45px;
+  margin-bottom: 35px;
+  background: #f9e9f0;
   border-radius: 13px;
-  padding: 18px;
-  background: #ffffff;
 }
 
-.case-engineering-visual img {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0 !important;
-  box-shadow: none !important;
+.portfolio-ending h2 {
+  font-size: clamp(65px, 10vw, 125px);
+  margin: 10px 0;
+  letter-spacing: -0.075em;
 }
 
-.case-engineering-visual > span {
-  display: block;
-  margin-top: 13px;
-  color: var(--mc-muted);
-  font-size: 10px;
+.portfolio-ending h2 span {
+  color: var(--pink);
+}
+
+.portfolio-ending-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.portfolio-ending-links a {
+  color: var(--pink-dark) !important;
+  font-size: 14px;
   font-weight: 750;
-  letter-spacing: 1px;
 }
 
-/* ============================================
-   DOCUMENTATION
-   ============================================ */
+/* Responsive */
 
-.case-docs-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.case-doc-card {
-  position: relative;
-  display: block;
-  min-height: 215px;
-  padding: 25px;
-  border: 1px solid var(--mc-line);
-  border-radius: 12px;
-  background: white;
-  transition: background-color .2s ease,
-              border-color .2s ease;
-}
-
-.case-doc-card:hover {
-  background: #fff9fb;
-  border-color: #d8abc1;
-}
-
-.case-doc-number {
-  color: var(--mc-pink-dark);
-  font-size: 11px;
-  font-weight: 800;
-}
-
-.case-doc-card h3 {
-  margin: 21px 0 10px;
-  font-size: 20px;
-}
-
-.case-doc-card p {
-  color: var(--mc-body);
-  font-size: 13px;
-  margin-right: 12px;
-}
-
-.case-doc-arrow {
-  position: absolute;
-  bottom: 20px;
-  right: 23px;
-  color: var(--mc-pink-dark);
-  font-size: 20px;
-}
-
-/* ============================================
-   ENDING
-   ============================================ */
-
-.case-ending {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 30px;
-  margin: 20px 0 40px;
-  padding: 60px 50px;
-  border-radius: 18px;
-  background: #fcf1f6;
-  overflow: hidden;
-}
-
-.case-ending-content {
-  max-width: 690px;
-}
-
-.case-ending h2 {
-  font-size: clamp(30px, 3.5vw, 46px);
-  margin: 15px 0;
-}
-
-.case-ending-content > p:not(.case-kicker) {
-  color: var(--mc-body);
-  font-size: 15px;
-}
-
-.case-ending-mark {
-  font-size: clamp(100px, 15vw, 200px);
-  line-height: 1;
-  font-weight: 850;
-  color: #edd0dd;
-  letter-spacing: -16px;
-  user-select: none;
-}
-
-/* ============================================
-   RESPONSIVE LAYOUT
-   ============================================ */
-
-@media (max-width: 950px) {
-
-  .case-hero {
-    gap: 25px;
-  }
-
-  .case-hero h1 {
-    font-size: 52px;
-  }
-
-  .case-hero-side-note {
-    right: 0;
-  }
-
-  .case-engineering-layout {
-    gap: 25px;
-  }
-
-}
-
-@media (max-width: 780px) {
-
-  .case-hero,
-  .case-story-layout,
-  .case-product,
-  .case-admin-product,
-  .case-engineering-layout {
+@media (max-width: 850px) {
+  .portfolio-hero,
+  .portfolio-about-grid,
+  .portfolio-build-grid,
+  .portfolio-admin {
     grid-template-columns: 1fr;
   }
 
-  .case-hero {
-    padding: 35px 0;
+  .portfolio-hero {
+    min-height: auto;
+    gap: 15px;
   }
 
-  .case-hero-product {
+  .portfolio-hero-visual {
     min-height: 450px;
   }
-
-  .case-story-layout {
-    gap: 25px;
-  }
-
-  .case-workflow-grid,
-  .case-docs-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .case-product-phm .case-product-copy,
-  .case-product-phm .case-product-art {
-    order: initial;
-  }
-
-  .case-ending {
-    grid-template-columns: 1fr;
-  }
-
-  .case-ending-mark {
-    display: none;
-  }
-
 }
 
-@media (max-width: 580px) {
-
-  .mc-case-study {
+@media (max-width: 650px) {
+  .mc-portfolio {
     width: calc(100vw - 24px);
   }
 
-  .case-section {
-    padding: 58px 0;
+  .portfolio-section {
+    padding: 60px 0;
   }
 
-  .case-section-heading h2 {
-    font-size: 32px;
-  }
-
-  .case-hero h1 {
+  .portfolio-hero h1 {
     font-size: 43px;
   }
 
-  .case-hero-lead {
+  .portfolio-lead {
     font-size: 16px;
   }
 
-  .case-hero-product {
-    min-height: 375px;
+  .portfolio-hero-visual {
+    min-height: 390px;
   }
 
-  .case-hero-device {
-    width: 205px;
+  .portfolio-phone {
+    width: 200px;
   }
 
-  .case-hero-backdrop {
-    inset: 8% 0;
-  }
-
-  .case-hero-side-note {
-    font-size: 10px;
-    bottom: 5%;
-  }
-
-  .case-workflow {
-    padding: 40px 20px;
-  }
-
-  .case-workflow-grid,
-  .case-docs-grid,
-  .case-feature-lines {
+  .portfolio-feature {
     grid-template-columns: 1fr;
+    padding: 25px;
+    gap: 20px;
   }
 
-  .case-product,
-  .case-admin-product {
-    padding: 24px;
+  .portfolio-phm .portfolio-feature-copy,
+  .portfolio-phm .portfolio-feature-visual {
+    order: initial;
   }
 
-  .case-product-copy {
-    padding: 0;
+  .portfolio-feature-visual {
+    min-height: 360px;
   }
 
-  .case-product-art {
-    min-height: 350px;
+  .portfolio-screen-mobile {
+    width: 200px;
   }
 
-  .case-phone-frame {
-    width: 205px;
+  .portfolio-admin {
+    padding: 25px;
   }
 
-  .case-ending {
+  .portfolio-connect {
+    padding: 45px 20px;
+  }
+
+  .portfolio-care-flow {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .portfolio-care-arrow {
+    transform: rotate(90deg);
+  }
+
+  .portfolio-care-icon {
+    width: 82px;
+    height: 82px;
+  }
+
+  .portfolio-doc-links a {
+    grid-template-columns: 35px 1fr 25px;
+    padding: 20px 4px;
+  }
+
+  .portfolio-ending {
     padding: 35px 24px;
   }
 
-  .case-actions {
-    flex-direction: column;
-    align-items: stretch;
+  .portfolio-ending h2 {
+    font-size: 61px;
   }
-
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .case-button,
-  .case-doc-card {
+  .portfolio-btn,
+  .portfolio-doc-links a {
     transition: none;
   }
 }
-
