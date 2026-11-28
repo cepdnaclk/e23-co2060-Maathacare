@@ -4,775 +4,496 @@ title: Home
 permalink: /
 ---
 
-<link rel="stylesheet"
-      href="{{ '/assets/css/home.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
 
-<div class="mc-home">
+<div class="mc-portfolio">
 
-  <!-- ========================================
-       1. HERO SECTION
-       ======================================== -->
+  <!-- HERO -->
 
-  <section class="health-hero" aria-labelledby="hero-title">
+  <section class="portfolio-hero" id="home">
+    <div class="portfolio-hero-copy">
+      <p class="portfolio-eyebrow">
+        UNIVERSITY OF PERADENIYA / GROUP 27
+      </p>
 
-    <div class="health-hero-copy">
-
-      <span class="health-eyebrow">
-        <span class="health-status-dot"></span>
-        DIGITAL MATERNAL HEALTHCARE
-      </span>
-
-      <h1 id="hero-title">
-        Better connected care
-        <span>for every mother.</span>
+      <h1>
+        A little closer<br>
+        to <span>connected care.</span>
       </h1>
 
-      <p class="health-hero-description">
-        MaathaCare is a digital maternal healthcare
-        platform connecting pregnant mothers,
-        Public Health Midwives and healthcare
-        administrators in Sri Lanka.
+      <p class="portfolio-lead">
+        Meet MaathaCare. A digital pregnancy support
+        system connecting mothers, Public Health
+        Midwives and healthcare administrators
+        in Sri Lanka.
       </p>
 
-      <p class="health-hero-support">
-        Supporting pregnancy monitoring, clinic
-        appointments, symptom tracking and
-        healthcare coordination through one
-        connected system.
-      </p>
-
-      <div class="health-actions">
-
-        <a href="#platform"
-           class="health-btn health-btn-primary">
-          Explore the Platform
-          <span aria-hidden="true">→</span>
+      <div class="portfolio-actions">
+        <a href="#platform" class="portfolio-btn">
+          Explore the platform
+          <span aria-hidden="true">↗</span>
         </a>
 
         <a href="{{ '/architecture/' | relative_url }}"
-           class="health-btn health-btn-secondary">
-          View Architecture
+           class="portfolio-text-btn">
+          How it works <span aria-hidden="true">↗</span>
         </a>
-
       </div>
 
-      <div class="health-hero-footer">
-        <span>University of Peradeniya</span>
-        <span class="health-dot-separator">•</span>
-        <span>CO2060 · Group 27</span>
-      </div>
-
+      <p class="portfolio-hero-note">
+        CO2060 SOFTWARE SYSTEMS DESIGN PROJECT
+      </p>
     </div>
 
-    <div class="health-hero-visual">
+    <div class="portfolio-hero-visual">
+      <div class="portfolio-hero-background"></div>
 
-      <div class="health-visual-glow"></div>
-
-      <div class="health-hero-visual-label">
-        <span class="health-small-dot"></span>
-        MOTHER APPLICATION
-      </div>
-
-      <div class="health-hero-phone">
-
-        <div class="health-phone-camera"></div>
-
+      <div class="portfolio-phone">
         <img
           src="{{ '/images/mother-dashboard.jpeg' | relative_url }}"
-          alt="Screenshot of the MaathaCare mother application"
-          fetchpriority="high">
-
+          alt="MaathaCare mother application dashboard">
       </div>
 
-      <div class="health-floating-card health-float-top">
-        <span class="health-floating-icon">01</span>
-        <div>
-          <strong>Pregnancy Support</strong>
-          <small>Information and tracking</small>
-        </div>
+      <div class="portfolio-hero-caption">
+        <span>01 — MOTHER APPLICATION</span>
+        <span>MAATHACARE PROJECT</span>
       </div>
-
-      <div class="health-floating-card health-float-bottom">
-        <span class="health-floating-icon">02</span>
-        <div>
-          <strong>Connected Care</strong>
-          <small>Mother and PHM workflows</small>
-        </div>
-      </div>
-
     </div>
-
   </section>
 
 
-  <!-- ========================================
-       2. PLATFORM INTRODUCTION
-       ======================================== -->
+  <!-- THE IDEA -->
 
-  <section class="health-section health-introduction"
+  <section class="portfolio-section portfolio-about"
            id="about">
 
-    <div class="health-section-heading">
-
-      <span class="health-section-label">
-        ABOUT MAATHACARE
-      </span>
-
-      <h2>
-        Maternal healthcare is a journey.
-        <span>It should be connected.</span>
-      </h2>
-
-      <p>
-        Pregnancy care requires coordination between
-        mothers and healthcare professionals.
-        MaathaCare brings essential digital tools
-        together to support that process.
-      </p>
-
+    <div class="portfolio-section-label">
+      <span>01</span>
+      <span>THE IDEA</span>
     </div>
 
-    <div class="health-purpose-grid">
+    <div class="portfolio-about-grid">
+      <h2>
+        Pregnancy is a journey.
+        <em>Care is a shared responsibility.</em>
+      </h2>
 
-      <article class="health-purpose-card">
-        <div class="health-purpose-number">01</div>
-
-        <h3>Accessible Information</h3>
+      <div class="portfolio-about-copy">
+        <p class="portfolio-large-text">
+          Behind every pregnancy is a network of
+          mothers, midwives and healthcare professionals.
+        </p>
 
         <p>
-          Provide a central place for pregnancy
-          information, appointments, symptom
-          records and supported resources.
+          In Sri Lanka, maternal healthcare involves
+          keeping track of pregnancy records,
+          clinic appointments, symptoms and
+          regular healthcare follow-up.
         </p>
-      </article>
-
-      <article class="health-purpose-card">
-        <div class="health-purpose-number">02</div>
-
-        <h3>Care Coordination</h3>
 
         <p>
-          Connect maternal healthcare activities
-          across the mother application and
-          healthcare worker interfaces.
+          MaathaCare explores how these activities
+          can be better organized and connected
+          through a digital platform.
         </p>
-      </article>
-
-      <article class="health-purpose-card">
-        <div class="health-purpose-number">03</div>
-
-        <h3>Organized Follow-up</h3>
-
-        <p>
-          Support healthcare workers with relevant
-          information and appointment-related
-          workflows for maternal follow-up.
-        </p>
-      </article>
-
+      </div>
     </div>
 
   </section>
 
 
-  <!-- ========================================
-       3. CONNECTED CARE MODEL
-       ======================================== -->
+  <!-- APPLICATION SHOWCASE -->
 
-  <section class="health-section health-care-section"
-           id="connected-care">
-
-    <div class="health-section-heading">
-
-      <span class="health-section-label">
-        THE MAATHACARE ECOSYSTEM
-      </span>
-
-      <h2>
-        Connecting the people
-        <span>behind maternal care.</span>
-      </h2>
-
-      <p>
-        MaathaCare is designed around the different
-        roles involved in maternal healthcare.
-      </p>
-
-    </div>
-
-    <div class="health-ecosystem">
-
-      <article class="health-ecosystem-card">
-
-        <div class="health-ecosystem-symbol">
-          <span>01</span>
-        </div>
-
-        <h3>Pregnant Mothers</h3>
-
-        <p>
-          Manage pregnancy information,
-          appointments and symptom records.
-        </p>
-
-        <a href="{{ '/manuals/mother/' | relative_url }}">
-          Mother User Guide →
-        </a>
-
-      </article>
-
-      <div class="health-ecosystem-connection"
-           aria-hidden="true">
-        <span>↔</span>
-      </div>
-
-      <article class="health-ecosystem-card health-ecosystem-center">
-
-        <div class="health-ecosystem-symbol">
-          <span>02</span>
-        </div>
-
-        <h3>Public Health Midwives</h3>
-
-        <p>
-          Access supported maternal information
-          and coordinate healthcare follow-up.
-        </p>
-
-        <a href="{{ '/manuals/phm/' | relative_url }}">
-          PHM User Guide →
-        </a>
-
-      </article>
-
-      <div class="health-ecosystem-connection"
-           aria-hidden="true">
-        <span>↔</span>
-      </div>
-
-      <article class="health-ecosystem-card">
-
-        <div class="health-ecosystem-symbol">
-          <span>03</span>
-        </div>
-
-        <h3>Healthcare Administrators</h3>
-
-        <p>
-          Manage supported administrative
-          activities through the web portal.
-        </p>
-
-        <a href="{{ '/manuals/admin/' | relative_url }}">
-          Admin User Guide →
-        </a>
-
-      </article>
-
-    </div>
-
-    <div class="health-ecosystem-note">
-      <span class="health-note-mark">i</span>
-      <p>
-        The platform supports information exchange
-        and healthcare coordination. It does not
-        replace clinical assessment by qualified
-        healthcare professionals.
-      </p>
-    </div>
-
-  </section>
-
-
-  <!-- ========================================
-       4. APPLICATION SHOWCASE
-       ======================================== -->
-
-  <section class="health-section health-platform"
+  <section class="portfolio-section portfolio-platform"
            id="platform">
 
-    <div class="health-section-heading">
+    <div class="portfolio-section-label">
+      <span>02</span>
+      <span>THE PLATFORM</span>
+    </div>
 
-      <span class="health-section-label">
-        EXPLORE THE PLATFORM
-      </span>
-
+    <div class="portfolio-section-heading">
       <h2>
-        Designed for the people
-        <span>who use it every day.</span>
+        Three perspectives.<br>
+        <em>One connected system.</em>
       </h2>
 
       <p>
-        Explore the actual MaathaCare interfaces
-        developed for mothers, PHMs and
-        healthcare administrators.
+        Explore the interfaces developed around
+        different roles in the maternal healthcare journey.
       </p>
-
     </div>
 
+    <!-- MOTHER APPLICATION -->
 
-    <!-- Mother application -->
-
-    <article class="health-product-panel">
-
-      <div class="health-product-copy">
-
-        <span class="health-product-category">
-          01 / MOTHER APPLICATION
+    <article class="portfolio-feature portfolio-mother">
+      <div class="portfolio-feature-copy">
+        <span class="portfolio-small-label">
+          FOR EXPECTANT MOTHERS
         </span>
 
         <h3>
-          Pregnancy support
-          in one place.
+          Pregnancy support,<br>
+          right at her fingertips.
         </h3>
 
         <p>
-          The mother application provides access
-          to pregnancy-related information,
-          appointments, symptom recording and
-          other supported healthcare features.
+          From pregnancy progress to clinic
+          appointments and symptom tracking,
+          MaathaCare helps mothers access
+          important information in one place.
         </p>
 
-        <ul class="health-check-list">
-          <li>Pregnancy progress information</li>
-          <li>Clinic appointments</li>
-          <li>Symptom recording and history</li>
-          <li>Supported reminders and notifications</li>
-        </ul>
+        <div class="portfolio-feature-tags">
+          <span>Pregnancy timeline</span>
+          <span>Symptom tracking</span>
+          <span>Appointments</span>
+          <span>Reminders</span>
+        </div>
 
-        <a class="health-text-link"
-           href="{{ '/manuals/mother/' | relative_url }}">
-          Explore Mother User Manual
-          <span aria-hidden="true">→</span>
+        <a href="{{ '/manuals/mother/' | relative_url }}"
+           class="portfolio-feature-link">
+          Explore the Mother app <span>↗</span>
         </a>
-
       </div>
 
-      <div class="health-product-visual health-mother-bg">
-
-        <div class="health-device-phone">
-
-          <div class="health-device-notch"></div>
-
+      <div class="portfolio-feature-visual">
+        <div class="portfolio-screen-mobile">
           <img
             src="{{ '/images/mother-dashboard.jpeg' | relative_url }}"
-            alt="MaathaCare mother mobile dashboard"
+            alt="Actual mother application interface"
             loading="lazy">
-
         </div>
-
+        <span class="portfolio-image-label">
+          MAATHACARE / MOTHER INTERFACE
+        </span>
       </div>
-
     </article>
 
 
-    <!-- PHM application -->
+    <!-- PHM APPLICATION -->
 
-    <article class="health-product-panel health-product-reverse">
-
-      <div class="health-product-copy">
-
-        <span class="health-product-category">
-          02 / PUBLIC HEALTH MIDWIFE
+    <article class="portfolio-feature portfolio-phm">
+      <div class="portfolio-feature-copy">
+        <span class="portfolio-small-label">
+          FOR PUBLIC HEALTH MIDWIVES
         </span>
 
         <h3>
-          Supporting healthcare
-          workers with information.
+          Supporting those<br>
+          who care for mothers.
         </h3>
 
         <p>
-          The PHM interface supports healthcare
-          coordination by making relevant
-          maternal information and workflows
-          available to authorized users.
+          The PHM interface provides access
+          to supported maternal information,
+          appointment workflows and follow-up
+          activities, helping organize the
+          healthcare process.
         </p>
 
-        <ul class="health-check-list">
-          <li>Registered mothers</li>
-          <li>Maternal information access</li>
-          <li>Symptom review workflows</li>
-          <li>Clinic and follow-up coordination</li>
-        </ul>
+        <div class="portfolio-feature-tags">
+          <span>Mother information</span>
+          <span>Symptom review</span>
+          <span>Clinic coordination</span>
+        </div>
 
-        <a class="health-text-link"
-           href="{{ '/manuals/phm/' | relative_url }}">
-          Explore PHM User Manual
-          <span aria-hidden="true">→</span>
+        <a href="{{ '/manuals/phm/' | relative_url }}"
+           class="portfolio-feature-link">
+          Explore the PHM interface <span>↗</span>
         </a>
-
       </div>
 
-      <div class="health-product-visual health-phm-bg">
-
-        <div class="health-device-phone">
-
-          <div class="health-device-notch"></div>
-
+      <div class="portfolio-feature-visual">
+        <div class="portfolio-screen-mobile">
           <img
             src="{{ '/images/phm-dashboard.jpeg' | relative_url }}"
-            alt="MaathaCare PHM interface screenshot"
+            alt="Actual PHM application interface"
             loading="lazy">
-
         </div>
-
+        <span class="portfolio-image-label">
+          MAATHACARE / PHM INTERFACE
+        </span>
       </div>
-
     </article>
 
 
-    <!-- Admin portal -->
+    <!-- ADMIN PORTAL -->
 
-    <article class="health-admin-panel">
-
-      <div class="health-admin-copy">
-
-        <span class="health-product-category">
-          03 / ADMINISTRATIVE WEB PORTAL
+    <article class="portfolio-admin">
+      <div class="portfolio-admin-copy">
+        <span class="portfolio-small-label">
+          FOR HEALTHCARE ADMINISTRATORS
         </span>
 
         <h3>
-          A clearer view of
-          healthcare administration.
+          A wider view of<br>
+          the healthcare system.
         </h3>
 
         <p>
-          The administrative portal supports
-          system management and coordination
-          through a web-based interface.
+          A web interface for administrative
+          functions and supported healthcare
+          management activities.
         </p>
 
-        <a class="health-text-link"
-           href="{{ '/manuals/admin/' | relative_url }}">
-          Explore Admin User Manual
-          <span aria-hidden="true">→</span>
+        <a href="{{ '/manuals/admin/' | relative_url }}"
+           class="portfolio-feature-link">
+          Explore the Admin portal <span>↗</span>
         </a>
-
       </div>
 
-      <div class="health-browser">
-
-        <div class="health-browser-toolbar">
-
-          <div class="health-browser-dots">
+      <div class="portfolio-browser">
+        <div class="portfolio-browser-bar">
+          <span class="portfolio-browser-dots">
             <i></i><i></i><i></i>
-          </div>
-
+          </span>
           <span>MaathaCare Administration</span>
-
         </div>
 
         <img
           src="{{ '/images/admin-dashboard.jpeg' | relative_url }}"
-          alt="MaathaCare administrative web portal"
+          alt="Actual MaathaCare administrative dashboard"
           loading="lazy">
-
       </div>
-
     </article>
 
   </section>
 
 
-  <!-- ========================================
-       5. FEATURES
-       ======================================== -->
+  <!-- CONNECTED CARE -->
 
-  <section class="health-section health-features"
-           id="features">
+  <section class="portfolio-section portfolio-connect"
+           id="connected-care">
 
-    <div class="health-section-heading">
+    <div class="portfolio-section-label">
+      <span>03</span>
+      <span>CONNECTED CARE</span>
+    </div>
 
-      <span class="health-section-label">
-        PLATFORM CAPABILITIES
-      </span>
-
+    <div class="portfolio-connect-heading">
       <h2>
-        Essential tools for
-        <span>maternal healthcare.</span>
+        The connection<br>
+        <em>makes the difference.</em>
       </h2>
 
       <p>
-        Features designed to organize
-        pregnancy-related information and
-        healthcare activities.
+        MaathaCare isn't designed as an isolated
+        pregnancy tracker. It brings role-specific
+        interfaces together through shared services.
       </p>
-
     </div>
 
-    <div class="health-feature-grid">
+    <div class="portfolio-care-flow">
 
-      <article class="health-feature-card">
-        <span class="health-feature-number">01</span>
-        <h3>Clinic Appointments</h3>
-        <p>
-          Organize and view upcoming maternal
-          healthcare appointments.
-        </p>
-      </article>
-
-      <article class="health-feature-card">
-        <span class="health-feature-number">02</span>
-        <h3>Symptom Tracking</h3>
-        <p>
-          Maintain a history of reported
-          pregnancy-related symptoms.
-        </p>
-      </article>
-
-      <article class="health-feature-card">
-        <span class="health-feature-number">03</span>
-        <h3>Digital Health Locker</h3>
-        <p>
-          Organize supported medical
-          documents and reports.
-        </p>
-      </article>
-
-      <article class="health-feature-card">
-        <span class="health-feature-number">04</span>
-        <h3>Pregnancy Timeline</h3>
-        <p>
-          Access week-by-week pregnancy
-          information and milestones.
-        </p>
-      </article>
-
-      <article class="health-feature-card">
-        <span class="health-feature-number">05</span>
-        <h3>Notifications</h3>
-        <p>
-          Receive configured reminders
-          through supported notification channels.
-        </p>
-      </article>
-
-      <article class="health-feature-card">
-        <span class="health-feature-number">06</span>
-        <h3>Multilingual Access</h3>
-        <p>
-          Support for English, Sinhala
-          and Tamil interfaces.
-        </p>
-      </article>
-
-    </div>
-
-    <div class="health-section-action">
-      <a href="{{ '/features/' | relative_url }}"
-         class="health-btn health-btn-primary">
-        Explore All Features →
-      </a>
-    </div>
-
-  </section>
-
-
-  <!-- ========================================
-       6. ARCHITECTURE
-       ======================================== -->
-
-  <section class="health-section health-architecture">
-
-    <div class="health-architecture-content">
-
-      <span class="health-section-label">
-        TECHNOLOGY & ARCHITECTURE
-      </span>
-
-      <h2>
-        Built on a connected
-        digital foundation.
-      </h2>
-
-      <p>
-        MaathaCare combines React Native
-        applications, a web administration portal,
-        a Spring Boot REST API and PostgreSQL
-        database services.
-      </p>
-
-      <div class="health-tech-tags">
-        <span>React Native</span>
-        <span>Spring Boot</span>
-        <span>PostgreSQL</span>
-        <span>Supabase</span>
-        <span>Railway</span>
-        <span>JWT</span>
+      <div class="portfolio-care-person">
+        <div class="portfolio-care-icon">
+          <svg viewBox="0 0 48 48" fill="none"
+               aria-hidden="true">
+            <rect x="12" y="4" width="24" height="40"
+                  rx="5" stroke="currentColor"
+                  stroke-width="2"/>
+            <path d="M19 10h10M21 38h6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"/>
+            <path d="M18 23l4 4 8-9"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Mother</h3>
+        <p>Records pregnancy information</p>
       </div>
 
-      <a href="{{ '/architecture/' | relative_url }}"
-         class="health-text-link">
-        Explore System Architecture →
-      </a>
+      <div class="portfolio-care-arrow"
+           aria-hidden="true">↔</div>
+
+      <div class="portfolio-care-person">
+        <div class="portfolio-care-icon platform-icon">
+          <svg viewBox="0 0 48 48" fill="none"
+               aria-hidden="true">
+            <ellipse cx="24" cy="11" rx="14" ry="6"
+                     stroke="currentColor" stroke-width="2"/>
+            <path d="M10 11v13c0 4 6 7 14 7s14-3 14-7V11"
+                  stroke="currentColor" stroke-width="2"/>
+            <path d="M10 24v12c0 4 6 7 14 7s14-3 14-7V24"
+                  stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>MaathaCare</h3>
+        <p>Processes and organizes records</p>
+      </div>
+
+      <div class="portfolio-care-arrow"
+           aria-hidden="true">↔</div>
+
+      <div class="portfolio-care-person">
+        <div class="portfolio-care-icon">
+          <svg viewBox="0 0 48 48" fill="none"
+               aria-hidden="true">
+            <circle cx="24" cy="13" r="8"
+                    stroke="currentColor" stroke-width="2"/>
+            <path d="M9 43v-5c0-9 6-15 15-15s15 6 15 15v5"
+                  stroke="currentColor" stroke-width="2"/>
+            <path d="M33 33v12m-6-6h12"
+                  stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>PHM</h3>
+        <p>Supports maternal follow-up</p>
+      </div>
 
     </div>
 
-    <div class="health-architecture-visual">
+    <p class="portfolio-flow-note">
+      Conceptual information flow. Medical assessment
+      and clinical decisions remain the responsibility
+      of qualified healthcare professionals.
+    </p>
+  </section>
 
-      <img
-        src="{{ '/architecture-diagram.png' | relative_url }}"
-        alt="MaathaCare system architecture"
-        loading="lazy">
 
+  <!-- TECHNICAL STORY -->
+
+  <section class="portfolio-section portfolio-build"
+           id="technology">
+
+    <div class="portfolio-section-label">
+      <span>04</span>
+      <span>BEHIND THE BUILD</span>
+    </div>
+
+    <div class="portfolio-build-grid">
+      <div class="portfolio-build-image">
+        <img
+          src="{{ '/architecture-diagram.png' | relative_url }}"
+          alt="MaathaCare system architecture diagram"
+          loading="lazy">
+      </div>
+
+      <div class="portfolio-build-copy">
+        <h2>
+          More than<br>
+          <em>a mobile app.</em>
+        </h2>
+
+        <p>
+          Behind MaathaCare is a software system
+          connecting mobile and web applications,
+          backend services and cloud-hosted data.
+        </p>
+
+        <div class="portfolio-tech-list">
+          <span>React Native</span>
+          <span>Spring Boot</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>Railway</span>
+          <span>Vercel</span>
+        </div>
+
+        <a href="{{ '/architecture/' | relative_url }}"
+           class="portfolio-feature-link">
+          Explore the architecture <span>↗</span>
+        </a>
+      </div>
     </div>
 
   </section>
 
 
-  <!-- ========================================
-       7. PROJECT DOCUMENTATION
-       ======================================== -->
+  <!-- DOCUMENTATION -->
 
-  <section class="health-section health-resources"
+  <section class="portfolio-section portfolio-docs"
            id="documentation">
 
-    <div class="health-section-heading">
+    <div class="portfolio-section-label">
+      <span>05</span>
+      <span>PROJECT DOCUMENTATION</span>
+    </div>
 
-      <span class="health-section-label">
-        EXPLORE OUR WORK
-      </span>
-
+    <div class="portfolio-section-heading">
       <h2>
-        Everything about
-        <span>the MaathaCare project.</span>
+        Curious about<br>
+        <em>how we built it?</em>
       </h2>
 
       <p>
-        Explore our software designs,
-        user manuals, development documentation
-        and project evaluation.
+        Explore the software, architecture,
+        user manuals and documentation
+        behind the MaathaCare project.
       </p>
-
     </div>
 
-    <div class="health-resource-grid">
+    <div class="portfolio-doc-links">
 
-      <a class="health-resource-card"
-         href="{{ '/features/' | relative_url }}">
-        <span>01 / PLATFORM</span>
-        <h3>Features</h3>
-        <p>Application functionality and screenshots.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/features/' | relative_url }}">
+        <span>01</span>
+        <strong>Platform Features</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
-      <a class="health-resource-card"
-         href="{{ '/architecture/' | relative_url }}">
-        <span>02 / ENGINEERING</span>
-        <h3>Architecture</h3>
-        <p>System structure and technical diagrams.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/architecture/' | relative_url }}">
+        <span>02</span>
+        <strong>System Architecture</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
-      <a class="health-resource-card"
-         href="{{ '/manuals/' | relative_url }}">
-        <span>03 / GUIDES</span>
-        <h3>User Manuals</h3>
-        <p>Instructions for each application role.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/manuals/' | relative_url }}">
+        <span>03</span>
+        <strong>User Manuals</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
-      <a class="health-resource-card"
-         href="{{ '/developer/' | relative_url }}">
-        <span>04 / DEVELOPMENT</span>
-        <h3>Developer Guide</h3>
-        <p>Implementation and deployment information.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/developer/' | relative_url }}">
+        <span>04</span>
+        <strong>Developer Guide</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
-      <a class="health-resource-card"
-         href="{{ '/testing/' | relative_url }}">
-        <span>05 / EVALUATION</span>
-        <h3>Testing & Results</h3>
-        <p>Testing methods and available evidence.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/testing/' | relative_url }}">
+        <span>05</span>
+        <strong>Testing and Results</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
-      <a class="health-resource-card"
-         href="{{ '/team/' | relative_url }}">
-        <span>06 / TEAM</span>
-        <h3>Our Team</h3>
-        <p>CO2060 Group 27 at University of Peradeniya.</p>
-        <strong>Explore →</strong>
+      <a href="{{ '/team/' | relative_url }}">
+        <span>06</span>
+        <strong>Meet the Team</strong>
+        <span class="portfolio-doc-arrow">↗</span>
       </a>
 
     </div>
-
   </section>
 
 
-  <!-- ========================================
-       8. FUTURE DEVELOPMENT
-       ======================================== -->
+  <!-- ENDING -->
 
-  <section class="health-future">
-
+  <section class="portfolio-ending">
     <div>
+      <p class="portfolio-eyebrow">
+        CO2060 · UNIVERSITY OF PERADENIYA
+      </p>
 
-      <span class="health-section-label">
-        LOOKING AHEAD
-      </span>
-
-      <h2>Continuing to improve maternal care.</h2>
+      <h2>MaathaCare<span>.</span></h2>
 
       <p>
-        Future directions include improved symptom
-        analysis and risk prediction, expanded
-        communication features, and further
-        healthcare system integration.
+        A student-developed digital maternal
+        healthcare support system.
       </p>
-
-      <small>
-        These are proposed enhancements, not
-        claims of clinically validated capabilities.
-      </small>
-
     </div>
 
-    <a class="health-btn health-btn-secondary"
-       href="{{ '/developer/' | relative_url }}">
-      Technical Documentation →
-    </a>
-
-  </section>
-
-
-  <!-- ========================================
-       9. PROJECT CTA
-       ======================================== -->
-
-  <section class="health-final">
-
-    <span class="health-section-label">
-      CO2060 · UNIVERSITY OF PERADENIYA
-    </span>
-
-    <h2>
-      Connecting technology
-      with maternal healthcare.
-    </h2>
-
-    <p>
-      Explore our implementation, documentation,
-      and development journey.
-    </p>
-
-    <div class="health-actions">
-
-      <a href="{{ '/features/' | relative_url }}"
-         class="health-btn health-btn-light">
-        Explore MaathaCare
+    <div class="portfolio-ending-links">
+      <a href="{{ '/team/' | relative_url }}">
+        Our Team ↗
       </a>
-
       <a href="https://github.com/cepdnaclk/e23-co2060-Maathacare"
-         class="health-btn health-btn-ghost"
-         target="_blank"
-         rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         GitHub Repository ↗
       </a>
-
     </div>
-
   </section>
 
 </div>
