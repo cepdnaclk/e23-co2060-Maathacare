@@ -1,0 +1,263 @@
+---
+layout: maatha
+title: PHM User Guide
+permalink: /manuals/phm/
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/manuals.css' | relative_url }}">
+
+<div class="mc-manuals">
+  <div class="mm-doc-layout">
+
+    <aside class="mm-sidebar">
+      <a class="mm-sidebar-back"
+         href="{{ '/manuals/' | relative_url }}">← All manuals</a>
+
+      <p class="mm-sidebar-title">PHM APPLICATION</p>
+
+      <nav aria-label="PHM guide sections">
+        <a href="#login">Staff login</a>
+        <a href="#mothers">Assigned mothers</a>
+        <a href="#clinic">Clinic scheduling</a>
+        <a href="#supplements">Supplement plans</a>
+        <a href="#records">Weekly health records</a>
+        <a href="#history">Record history</a>
+        <a href="#help">Troubleshooting</a>
+        <a href="#security">Privacy and security</a>
+      </nav>
+
+      <div class="mm-sidebar-roles">
+        <span>OTHER GUIDES</span>
+        <a href="{{ '/manuals/mother/' | relative_url }}">Mother Guide ↗</a>
+        <a href="{{ '/manuals/admin/' | relative_url }}">Admin Guide ↗</a>
+      </div>
+    </aside>
+
+    <main class="mm-doc-content">
+
+      <header class="mm-doc-hero">
+        <p class="mm-eyebrow">USER MANUAL / 02</p>
+        <h1>Public Health Midwife Guide</h1>
+        <p class="mm-lead">
+          Instructions for accessing assigned mothers,
+          scheduling clinic appointments, recording
+          health information, and reviewing maternal history.
+        </p>
+      </header>
+
+      <section class="mm-doc-section" id="login">
+        <h2>Sign in as Health Staff</h2>
+
+        <div class="mm-screen-preview">
+          <img
+            src="{{ '/images/phm-dashboard.jpeg' | relative_url }}"
+            alt="MaathaCare PHM dashboard"
+            loading="lazy">
+          <p>PHM application dashboard</p>
+        </div>
+
+        <ol class="mm-instructions">
+          <li>Open the MaathaCare mobile application.</li>
+          <li>Select <strong>I am Health Staff</strong>.</li>
+          <li>Open Staff Login.</li>
+          <li>Enter your assigned Staff ID.</li>
+          <li>Enter your password.</li>
+          <li>Submit the form and wait for the PHM dashboard.</li>
+        </ol>
+
+        <div class="mm-callout">
+          PHM accounts are provisioned through the
+          authorized administrative workflow.
+          Public self-registration is not the intended process.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="mothers">
+        <p class="mm-eyebrow">MOTHER MANAGEMENT</p>
+        <h2>View assigned mothers</h2>
+
+        <ol class="mm-instructions">
+          <li>Open the PHM dashboard after login.</li>
+          <li>Find the assigned mothers list.</li>
+          <li>Review the mothers available for your area.</li>
+          <li>Select the correct mother to open the profile.</li>
+          <li>Verify the identity before viewing or entering records.</li>
+        </ol>
+
+        <p>
+          Mother-to-PHM association is based on
+          location information supplied during registration.
+          Access is limited by the authorized workflow.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="clinic">
+        <p class="mm-eyebrow">CLINIC MANAGEMENT</p>
+        <h2>Schedule a clinic appointment</h2>
+
+        <ol class="mm-instructions">
+          <li>Select the correct Mother.</li>
+          <li>Open Clinic Scheduling or Appointment Management.</li>
+          <li>Enter the appointment date.</li>
+          <li>
+            Complete other available fields such as time,
+            location, type, remarks, or status.
+          </li>
+          <li>Review the appointment details carefully.</li>
+          <li>Save the appointment.</li>
+          <li>Reopen the list and confirm that it appears.</li>
+        </ol>
+
+        <div class="mm-callout">
+          Confirm the Mother's identity, appointment
+          date, and location before saving. The appointment
+          can be used by the Mother view and reminder workflow.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="supplements">
+        <h2>Add a supplement schedule</h2>
+
+        <ol class="mm-instructions">
+          <li>Select the correct Mother.</li>
+          <li>Open the supplement or medication management area.</li>
+          <li>Enter the supplement details shown by the form.</li>
+          <li>
+            Complete dosage, frequency, and duration
+            only where those fields are provided.
+          </li>
+          <li>Save the plan.</li>
+          <li>Verify that it belongs to the correct Mother account.</li>
+        </ol>
+
+        <p>
+          Saved supplement information can support
+          the reminder workflow. The user interface
+          does not establish independent clinical
+          prescribing or dosage recommendations.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="records">
+        <p class="mm-eyebrow">CLINICAL RECORDS</p>
+        <h2>Record weekly health information</h2>
+
+        <ol class="mm-instructions">
+          <li>Open the selected Mother's profile.</li>
+          <li>Open the current visit or weekly record form.</li>
+          <li>Record attendance where a control is available.</li>
+          <li>Enter the measurements and clinical information requested.</li>
+          <li>Review the entries for mistakes.</li>
+          <li>Save the new record.</li>
+          <li>Open history and verify that the entry appears.</li>
+        </ol>
+
+        <div class="mm-callout">
+          The documented workflow retains separate
+          historical entries. Saving a new visit should
+          not replace earlier weekly records.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="history">
+        <h2>Review historical records</h2>
+
+        <ol class="mm-instructions">
+          <li>Select the correct Mother.</li>
+          <li>Open weekly or clinic history.</li>
+          <li>Review saved entries in sequence.</li>
+          <li>Open an older entry if supported.</li>
+          <li>Return to the current record without overwriting history.</li>
+        </ol>
+
+        <p>
+          Historical records support progress review
+          across previous visits and recorded weeks.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="help">
+        <p class="mm-eyebrow">HELP</p>
+        <h2>Common problems</h2>
+
+        <div class="mm-accordion">
+          <details>
+            <summary>Staff ID not found</summary>
+            <p>
+              The Staff ID may not be registered.
+              Ask an authorized administrator
+              to verify the account.
+            </p>
+          </details>
+
+          <details>
+            <summary>Staff account is inactive</summary>
+            <p>
+              Contact an authorized administrator.
+              An inactive account cannot use the staff login.
+            </p>
+          </details>
+
+          <details>
+            <summary>Invalid password</summary>
+            <p>
+              Re-enter the password carefully.
+              Follow an authorized password-reset
+              process if one is available.
+            </p>
+          </details>
+
+          <details>
+            <summary>Application cannot contact the server</summary>
+            <p>
+              Check internet access and retry later.
+              Do not repeatedly edit health records
+              while the connection is unstable.
+            </p>
+          </details>
+
+          <details>
+            <summary>Mother data is not appearing</summary>
+            <p>
+              Check the selected Mother and authorized
+              area association. Report persistent
+              data or access issues to the administrator.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="security">
+        <h2>Privacy and secure use</h2>
+
+        <div class="mm-info-list">
+          <div>
+            <strong>Confirm the Mother identity</strong>
+            <p>Check the correct profile before entering information.</p>
+          </div>
+
+          <div>
+            <strong>Protect account credentials</strong>
+            <p>Do not share Staff IDs or passwords.</p>
+          </div>
+
+          <div>
+            <strong>Use authorized access</strong>
+            <p>Work only with records available through your assigned role.</p>
+          </div>
+
+          <div>
+            <strong>Sign out on shared devices</strong>
+            <p>Do not leave healthcare records accessible to others.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="mm-doc-footer">
+        <a href="{{ '/manuals/mother/' | relative_url }}">← Mother Guide</a>
+        <a href="{{ '/manuals/admin/' | relative_url }}">Next: Admin Guide →</a>
+      </footer>
+
+    </main>
+  </div>
+</div>
