@@ -3,10 +3,6 @@ layout: maatha
 title: Architecture
 permalink: /architecture/
 ---
-
-# System Architecture
-
-
 # System Architecture
 
 MaathaCare follows a three-tier architecture consisting of role-specific frontend applications, a Spring Boot REST API, and a PostgreSQL database hosted through Supabase.
