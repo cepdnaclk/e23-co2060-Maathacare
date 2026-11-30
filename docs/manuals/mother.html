@@ -1,0 +1,401 @@
+---
+layout: maatha
+title: Mother User Guide
+permalink: /manuals/mother/
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/manuals.css' | relative_url }}">
+
+<div class="mc-manuals">
+
+  <div class="mm-doc-layout">
+
+    <aside class="mm-sidebar">
+      <a class="mm-sidebar-back"
+         href="{{ '/manuals/' | relative_url }}">← All manuals</a>
+
+      <p class="mm-sidebar-title">MOTHER APPLICATION</p>
+
+      <nav aria-label="Mother guide sections">
+        <a href="#start">Getting started</a>
+        <a href="#registration">Registration</a>
+        <a href="#login">Login and dashboard</a>
+        <a href="#profile">Profile</a>
+        <a href="#appointments">Appointments</a>
+        <a href="#timeline">Pregnancy timeline</a>
+        <a href="#locker">Health Locker</a>
+        <a href="#kick">Kick Counter</a>
+        <a href="#symptoms">Symptoms Tracker</a>
+        <a href="#notifications">Notifications</a>
+        <a href="#language">Languages</a>
+        <a href="#troubleshooting">Troubleshooting</a>
+      </nav>
+
+      <div class="mm-sidebar-roles">
+        <span>OTHER GUIDES</span>
+        <a href="{{ '/manuals/phm/' | relative_url }}">PHM Guide ↗</a>
+        <a href="{{ '/manuals/admin/' | relative_url }}">Admin Guide ↗</a>
+      </div>
+    </aside>
+
+    <main class="mm-doc-content">
+
+      <header class="mm-doc-hero">
+        <p class="mm-eyebrow">USER MANUAL / 01</p>
+        <h1>Mother Application</h1>
+        <p class="mm-lead">
+          Learn how to use MaathaCare to access
+          pregnancy information, clinic appointments,
+          symptom records, and personal tracking tools.
+        </p>
+      </header>
+
+      <section class="mm-doc-section" id="start">
+        <h2>Getting started</h2>
+        <p>
+          Open MaathaCare on your Android device.
+          Choose <strong>I am a Mother</strong> from the
+          role-selection screen.
+        </p>
+
+        <div class="mm-screen-preview">
+          <img
+            src="{{ '/images/mother-dashboard.jpeg' | relative_url }}"
+            alt="MaathaCare mother dashboard"
+            loading="lazy">
+          <p>Mother application dashboard</p>
+        </div>
+
+        <div class="mm-callout">
+          The documented mobile platform target is
+          Android 8.0 or later. An internet connection
+          is required for server-based operations.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="registration">
+        <p class="mm-eyebrow">ACCOUNT SETUP</p>
+        <h2>Create your account</h2>
+        <p>
+          From the Mother login flow, open the registration
+          screen and complete the required information.
+        </p>
+
+        <ol class="mm-instructions">
+          <li>Enter your phone number.</li>
+          <li>Create a password and confirm it.</li>
+          <li>Enter your full name and NIC number.</li>
+          <li>Enter an emergency contact and home address.</li>
+          <li>Select your date of birth and blood group.</li>
+          <li>Select your Last Menstrual Period (LMP) date.</li>
+          <li>Select Province, District, and MOH Area.</li>
+          <li>Wait for the GN Division list and select your division.</li>
+          <li>Review your details and choose <strong>Sign Up</strong>.</li>
+          <li>Return to Mother Login and sign in.</li>
+        </ol>
+
+        <details class="mm-detail">
+          <summary>Registration requirements</summary>
+          <div>
+            <p>
+              All required fields must be completed.
+              Password confirmation must match.
+              The documented registration screen checks
+              the NIC as exactly 12 characters.
+              Duplicate phone-number registration is rejected.
+            </p>
+            <p>
+              The selected GN Division can be used to associate
+              a mother with a PHM when matching information exists.
+            </p>
+          </div>
+        </details>
+      </section>
+
+      <section class="mm-doc-section" id="login">
+        <h2>Login and dashboard</h2>
+
+        <ol class="mm-instructions">
+          <li>Select the Mother role.</li>
+          <li>Enter your registered phone number.</li>
+          <li>Enter your password.</li>
+          <li>Submit the form and open the Mother dashboard.</li>
+          <li>Choose the feature you want from the available navigation.</li>
+        </ol>
+
+        <p>
+          The dashboard provides access to the supported
+          pregnancy information and tracking features.
+          Incorrect credentials or an unavailable backend
+          can prevent login.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="profile">
+        <h2>View or edit your profile</h2>
+
+        <ol class="mm-instructions">
+          <li>Open <strong>Profile</strong>.</li>
+          <li>Review the personal and pregnancy information shown.</li>
+          <li>Use Edit if the interface provides it.</li>
+          <li>Change only fields the screen permits you to edit.</li>
+          <li>Save and reopen the profile to verify the changes.</li>
+        </ol>
+
+        <div class="mm-callout">
+          PHM-entered clinical information is intended
+          to remain protected from direct Mother editing.
+          Contact the PHM if a clinical record needs correction.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="appointments">
+        <p class="mm-eyebrow">CLINIC MANAGEMENT</p>
+        <h2>View clinic appointments</h2>
+
+        <ol class="mm-instructions">
+          <li>Open the appointment or upcoming-clinic area.</li>
+          <li>Find your next scheduled appointment.</li>
+          <li>Check the displayed date, time, and location.</li>
+          <li>Contact your assigned PHM if details are missing or incorrect.</li>
+        </ol>
+
+        <div class="mm-callout">
+          <strong>Important:</strong> PHMs schedule clinic
+          appointments. Mothers do not create clinic
+          appointments in the documented workflow.
+        </div>
+
+        <details class="mm-detail">
+          <summary>How clinic reminders work</summary>
+          <div>
+            <ol>
+              <li>Allow notification permission on your phone.</li>
+              <li>Keep appointment information correct through your PHM.</li>
+              <li>Maintain internet access where possible.</li>
+              <li>Check the appointment inside the app even if no reminder appears.</li>
+            </ol>
+            <p>Reminder delivery is not guaranteed.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="mm-doc-section" id="timeline">
+        <p class="mm-eyebrow">PREGNANCY INFORMATION</p>
+        <h2>Explore the pregnancy timeline</h2>
+
+        <ol class="mm-instructions">
+          <li>Open <strong>Explore</strong> or <strong>Pregnancy Timeline</strong>.</li>
+          <li>Check the displayed pregnancy week.</li>
+          <li>Open information for the current week.</li>
+          <li>Read the educational and development content.</li>
+          <li>Navigate to other available weeks when supported.</li>
+        </ol>
+
+        <p>
+          Timeline content supports pregnancy awareness.
+          It does not diagnose medical conditions.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="locker">
+        <p class="mm-eyebrow">HEALTH DOCUMENTS</p>
+        <h2>Digital Health Locker</h2>
+
+        <p>
+          Store pregnancy-related medical documents
+          in your account.
+        </p>
+
+        <ol class="mm-instructions">
+          <li>Open <strong>Digital Health Locker</strong>.</li>
+          <li>Choose Add or Upload document.</li>
+          <li>Select the pregnancy-related file.</li>
+          <li>Complete the upload and wait for confirmation.</li>
+          <li>Reopen the locker to check that the document appears.</li>
+          <li>Open the saved document where viewing is supported.</li>
+        </ol>
+
+        <div class="mm-spec-grid">
+          <div>
+            <strong>File types</strong>
+            <span>PDF, JPEG, PNG</span>
+          </div>
+          <div>
+            <strong>Maximum size</strong>
+            <span>10 MB per document</span>
+          </div>
+        </div>
+
+        <p>
+          Upload only relevant medical documents.
+          The specific file-validation messages may differ
+          between application builds.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="kick">
+        <p class="mm-eyebrow">PERSONAL TRACKING</p>
+        <h2>Kick Counter</h2>
+
+        <p>
+          The documented Kick Counter becomes available
+          from pregnancy week 26 and uses a one-hour
+          counting session.
+        </p>
+
+        <ol class="mm-instructions">
+          <li>Open <strong>Kick Counter</strong>.</li>
+          <li>Follow the on-screen message if the feature is still locked.</li>
+          <li>Start a counting session when available.</li>
+          <li>Record each kick using the counter control.</li>
+          <li>Finish or save the session as shown.</li>
+          <li>Check the saved count in history.</li>
+        </ol>
+
+        <div class="mm-callout">
+          Kick counting is not a diagnostic test.
+          Follow your clinician's advice and seek
+          professional care if you are concerned.
+          Do not wait for an app threshold or timer.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="symptoms">
+        <h2>Symptoms Tracker</h2>
+
+        <ol class="mm-instructions">
+          <li>Open <strong>Symptoms</strong>.</li>
+          <li>Select the symptoms that apply from the available options.</li>
+          <li>Enter any additional information requested.</li>
+          <li>Save the symptom record.</li>
+          <li>Open history and confirm the new entry appears.</li>
+        </ol>
+
+        <p>
+          The manual does not establish a definitive list
+          of symptom choices or optional fields.
+          Use the tracker for recording information,
+          not for self-diagnosis.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="notifications">
+        <h2>Notifications</h2>
+
+        <ol class="mm-instructions">
+          <li>Allow notification permission.</li>
+          <li>Sign in to your correct Mother account.</li>
+          <li>Check notifications when they arrive.</li>
+          <li>Confirm important details inside MaathaCare.</li>
+        </ol>
+
+        <p>
+          Notification delivery depends on permissions,
+          internet connectivity, the backend, and
+          device background behaviour.
+        </p>
+      </section>
+
+      <section class="mm-doc-section" id="language">
+        <h2>Language selection</h2>
+
+        <ol class="mm-instructions">
+          <li>Open a screen containing the Language Switcher.</li>
+          <li>Choose English, Sinhala, or Tamil.</li>
+          <li>Check whether the displayed text changes.</li>
+          <li>Verify other screens individually if needed.</li>
+        </ol>
+
+        <div class="mm-callout">
+          Multilingual support is partially implemented.
+          Only translated screens are guaranteed to
+          reflect the selected language.
+        </div>
+      </section>
+
+      <section class="mm-doc-section" id="troubleshooting">
+        <p class="mm-eyebrow">HELP</p>
+        <h2>Common problems</h2>
+
+        <div class="mm-accordion">
+          <details>
+            <summary>The GN Division list will not load</summary>
+            <p>
+              Check the internet connection, reselect the
+              MOH Area, and retry. Report persistent problems.
+            </p>
+          </details>
+
+          <details>
+            <summary>My phone number is already registered</summary>
+            <p>
+              Use the existing account. The manual does not
+              document a specific password-recovery screen.
+            </p>
+          </details>
+
+          <details>
+            <summary>I cannot log in</summary>
+            <p>
+              Check your registered phone number, password,
+              and internet connection. The backend may be unavailable.
+            </p>
+          </details>
+
+          <details>
+            <summary>An expected appointment is missing</summary>
+            <p>
+              Reopen or refresh the appointment area and
+              contact your PHM if it remains missing.
+            </p>
+          </details>
+
+          <details>
+            <summary>A medical document will not upload</summary>
+            <p>
+              Check the file type and size, confirm internet
+              access, and retry once. Use PDF, JPEG, or PNG,
+              within the documented 10 MB limit.
+            </p>
+          </details>
+
+          <details>
+            <summary>A notification did not arrive</summary>
+            <p>
+              Check notification permission and connectivity.
+              Always verify your schedule inside the app.
+            </p>
+          </details>
+
+          <details>
+            <summary>Registration fails after GN Division selection</summary>
+            <p>
+              A documented assignment issue can occur when
+              multiple PHMs match the same GN Division.
+              Do not enter incorrect location details to bypass it.
+              Report the issue to the project administrator or PHM.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <div class="mm-safety">
+        <strong>Medical safety</strong>
+        <p>
+          MaathaCare does not replace professional medical
+          care. For urgent symptoms or emergencies, contact
+          the appropriate healthcare or emergency services.
+          Do not change medication or supplement dosages
+          based only on app information.
+        </p>
+      </div>
+
+      <footer class="mm-doc-footer">
+        <a href="{{ '/manuals/' | relative_url }}">← All manuals</a>
+        <a href="{{ '/manuals/phm/' | relative_url }}">Next: PHM Guide →</a>
+      </footer>
+
+    </main>
+  </div>
+</div>
