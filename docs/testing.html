@@ -1,0 +1,185 @@
+---
+layout: maatha
+title: Testing and Results
+permalink: /testing/
+---
+<link rel="stylesheet" href="{{ '/assets/css/testing.css' | relative_url }}">
+<div class="tr-page">
+  <aside class="tr-sidebar" aria-label="On this page"><p class="tr-nav-label">ON THIS PAGE</p><nav>
+  <a href="#overview">Overview</a><a href="#environment">Test environment</a><a href="#explorer">Test case explorer</a><a href="#performance">Performance</a><a href="#bugs">Bug fixes</a><a href="#limitations">Limitations</a><a href="#methods">Methods and evidence</a>
+  </nav><p class="tr-nav-note">Source: System Testing Record &amp; Evidence Template, v1.0, 74 pages.</p></aside>
+  <main class="tr-main">
+    <header class="tr-hero" id="overview"><p class="tr-eyebrow">MAATHACARE / QUALITY ASSURANCE</p><h1>Testing &amp; Results<span>.</span></h1>
+      <p class="tr-lead">A transparent view of how MaathaCare was tested, the outcomes recorded by Group 27, and the limitations still documented in its final system testing report.</p>
+      <div class="tr-meta"><span>CO2060 · Group E23 GR 27 / MACS</span><span>24–25 September 2026</span><span>Build v1.0.0</span></div>
+    </header>
+    <section class="tr-section tr-summary" aria-labelledby="summary-title"><div class="tr-heading"><p class="tr-eyebrow">01 / RESULTS AT A GLANCE</p><h2 id="summary-title">Recorded test outcomes</h2><p>These figures are transcribed from the report's final summary (p. 73), not independently rerun test results.</p></div>
+      <div class="tr-stats"><div><strong>27</strong><span>Executed test cases</span></div><div><strong>27</strong><span>Marked PASS in report</span></div><div><strong>3</strong><span>Logged bugs, resolved and retested</span></div><div><strong>0</strong><span>Automated tests recorded</span></div></div>
+      <div class="tr-note"><strong>How to interpret these numbers</strong><p>The report lists all 27 cases as PASS, but PERF-01 records 40.87 s against a target below 3 s, while LOCK-02 has a generic error message that falls short of its expected clear validation feedback. These are documented limitations, not hidden failures or a basis for a verified 100% compliance claim.</p><a href="#limitations">Read the limitations →</a></div>
+    </section>
+    <section class="tr-section" id="environment"><div class="tr-heading"><p class="tr-eyebrow">02 / TEST ENVIRONMENT</p><h2>What was tested, and where?</h2><p>Environment documented on p. 3.</p></div><div class="tr-specs">
+      <div><span>Physical device</span><strong>Nothing CMF Phone 2 Pro</strong></div><div><span>Operating system</span><strong>Android 14</strong></div><div><span>Mobile build</span><strong>MaathaCare v1.0.0</strong></div><div><span>Backend</span><strong>Spring Boot on Railway</strong></div><div><span>Data / storage</span><strong>Supabase PostgreSQL / Storage</strong></div><div><span>Notifications</span><strong>FCM — as identified in test record</strong></div><div><span>Test dates</span><strong>24–25 September 2026</strong></div><div><span>Test data</span><strong>Non-sensitive sample records</strong></div>
+      </div></section>
+    <section class="tr-section" id="explorer"><div class="tr-heading"><p class="tr-eyebrow">03 / TEST CASE EXPLORER</p><h2>Examine the evidence by test case.</h2><p>Search the full recorded 27-case catalogue. Expand a case to view the observed result, mapped requirement, and report page reference.</p></div>
+      <div class="tr-filter"><label for="tr-search">Search cases</label><input id="tr-search" type="search" placeholder="Search ID, feature, or requirement…" autocomplete="off"/>
+      <label for="tr-category">Category</label><select id="tr-category"><option value="all">All categories</option><option>Authentication</option><option>Mother &amp; PHM</option><option>Notifications</option><option>Storage &amp; tracking</option><option>Performance</option><option>Usability</option><option>Deployment</option></select></div>
+      <div class="tr-results-head"><span id="tr-visible">Showing all 27 test cases</span><span>Recorded outcomes: PASS</span></div>
+      <div class="tr-case-list"><details class="tr-case" data-category="Authentication" data-keywords="auth-01 mother self-registration req-fn-001 registration with valid and invalid details tested; registration bug fixed and retested.">
+      <summary><span class="tr-case-id">AUTH-01</span><span class="tr-case-title">Mother self-registration</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Registration with valid and invalid details tested; registration bug fixed and retested.</p><dl><div><dt>Area</dt><dd>Authentication</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-001</dd></div><div><dt>Evidence in report</dt><dd>pp. 6–7</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Authentication" data-keywords="auth-02 valid login and jwt session req-fn-004 valid login and role dashboard verified.">
+      <summary><span class="tr-case-id">AUTH-02</span><span class="tr-case-title">Valid login and JWT session</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Valid login and role dashboard verified.</p><dl><div><dt>Area</dt><dd>Authentication</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-004</dd></div><div><dt>Evidence in report</dt><dd>pp. 8</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Authentication" data-keywords="auth-03 invalid login handling req-fn-004 incorrect credentials were rejected.">
+      <summary><span class="tr-case-id">AUTH-03</span><span class="tr-case-title">Invalid login handling</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Incorrect credentials were rejected.</p><dl><div><dt>Area</dt><dd>Authentication</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-004</dd></div><div><dt>Evidence in report</dt><dd>pp. 9</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Authentication" data-keywords="auth-04 role-based access control req-fn-005; req-sc-010–013 role restrictions and read-only access verified in the recorded tests.">
+      <summary><span class="tr-case-id">AUTH-04</span><span class="tr-case-title">Role-based access control</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Role restrictions and read-only access verified in the recorded tests.</p><dl><div><dt>Area</dt><dd>Authentication</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-005; REQ-SC-010–013</dd></div><div><dt>Evidence in report</dt><dd>pp. 10–11</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Authentication" data-keywords="auth-05 phm/admin-controlled registration req-fn-003 admin-controlled phm account creation verified.">
+      <summary><span class="tr-case-id">AUTH-05</span><span class="tr-case-title">PHM/admin-controlled registration</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Admin-controlled PHM account creation verified.</p><dl><div><dt>Area</dt><dd>Authentication</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-003</dd></div><div><dt>Evidence in report</dt><dd>pp. 12–13</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="prof-01 create/update mother profile req-fn-010; 013 profile updates remained saved.">
+      <summary><span class="tr-case-id">PROF-01</span><span class="tr-case-title">Create/update mother profile</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Profile updates remained saved.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-010; 013</dd></div><div><dt>Evidence in report</dt><dd>pp. 14–15</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="prof-02 mother read-only medical information req-fn-015 the tested clinical fields remained read-only to the mother role.">
+      <summary><span class="tr-case-id">PROF-02</span><span class="tr-case-title">Mother read-only medical information</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>The tested clinical fields remained read-only to the Mother role.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-015</dd></div><div><dt>Evidence in report</dt><dd>pp. 16–19</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="clin-01 phm clinic appointment scheduling req-fn-020 phm appointment scheduling recorded as passed.">
+      <summary><span class="tr-case-id">CLIN-01</span><span class="tr-case-title">PHM clinic appointment scheduling</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>PHM appointment scheduling recorded as passed.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-020</dd></div><div><dt>Evidence in report</dt><dd>pp. 20–24</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="clin-02 upcoming appointment on mother dashboard req-fn-022 scheduled appointments appeared on the mother dashboard.">
+      <summary><span class="tr-case-id">CLIN-02</span><span class="tr-case-title">Upcoming appointment on mother dashboard</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Scheduled appointments appeared on the Mother dashboard.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-022</dd></div><div><dt>Evidence in report</dt><dd>pp. 25–26</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="clin-03 clinic attendance / weekly visit history req-fn-023 visit and history records were preserved.">
+      <summary><span class="tr-case-id">CLIN-03</span><span class="tr-case-title">Clinic attendance / weekly visit history</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Visit and history records were preserved.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-023</dd></div><div><dt>Evidence in report</dt><dd>pp. 27–28</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Notifications" data-keywords="notif-01 appointment reminder delivery req-fn-021 appointment notification received on the test device.">
+      <summary><span class="tr-case-id">NOTIF-01</span><span class="tr-case-title">Appointment reminder delivery</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Appointment notification received on the test device.</p><dl><div><dt>Area</dt><dd>Notifications</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-021</dd></div><div><dt>Evidence in report</dt><dd>pp. 29–30</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Notifications" data-keywords="sup-01 supplement reminder and adherence log req-fn-042; 043 supplement reminder was received.">
+      <summary><span class="tr-case-id">SUP-01</span><span class="tr-case-title">Supplement reminder and adherence log</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Supplement reminder was received.</p><dl><div><dt>Area</dt><dd>Notifications</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-042; 043</dd></div><div><dt>Evidence in report</dt><dd>pp. 31–32</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Mother &amp; PHM" data-keywords="med-01 vital signs and weekly health record req-fn-030 weekly clinical information saved and history visible.">
+      <summary><span class="tr-case-id">MED-01</span><span class="tr-case-title">Vital signs and weekly health record</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Weekly clinical information saved and history visible.</p><dl><div><dt>Area</dt><dd>Mother &amp; PHM</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-030</dd></div><div><dt>Evidence in report</dt><dd>pp. 33–34</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Storage &amp; tracking" data-keywords="lock-01 digital health locker upload req-fn-031 a supported pdf was uploaded and retrievable after reload.">
+      <summary><span class="tr-case-id">LOCK-01</span><span class="tr-case-title">Digital Health Locker upload</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>A supported PDF was uploaded and retrievable after reload.</p><dl><div><dt>Area</dt><dd>Storage &amp; tracking</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-031</dd></div><div><dt>Evidence in report</dt><dd>pp. 35–36</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Storage &amp; tracking" data-keywords="lock-02 digital locker file validation req-fn-031; req-sc-023 recorded pass for rejection, but the displayed error is generic rather than a specific validation message.">
+      <summary><span class="tr-case-id">LOCK-02</span><span class="tr-case-title">Digital Locker file validation</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Recorded PASS for rejection, but the displayed error is generic rather than a specific validation message.</p><dl><div><dt>Area</dt><dd>Storage &amp; tracking</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-031; REQ-SC-023</dd></div><div><dt>Evidence in report</dt><dd>pp. 37–38</dd></div></dl><p class="tr-case-warning">Evidence requires clarification; see the limitations section below.</p></div>
+    </details>
+<details class="tr-case" data-category="Storage &amp; tracking" data-keywords="sym-01 symptom tracking progress report req-fn-06 symptom records were retained in history.">
+      <summary><span class="tr-case-id">SYM-01</span><span class="tr-case-title">Symptom tracking</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Symptom records were retained in history.</p><dl><div><dt>Area</dt><dd>Storage &amp; tracking</dd></div><div><dt>Mapped requirement</dt><dd>Progress Report REQ-FN-06</dd></div><div><dt>Evidence in report</dt><dd>pp. 39–40</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Storage &amp; tracking" data-keywords="kick-01 kick counter and history progress report req-fn-07 kick-counting sessions and history were retained.">
+      <summary><span class="tr-case-id">KICK-01</span><span class="tr-case-title">Kick counter and history</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Kick-counting sessions and history were retained.</p><dl><div><dt>Area</dt><dd>Storage &amp; tracking</dd></div><div><dt>Mapped requirement</dt><dd>Progress Report REQ-FN-07</dd></div><div><dt>Evidence in report</dt><dd>pp. 41–42</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Storage &amp; tracking" data-keywords="time-01 pregnancy timeline req-fn-060; 061 week-specific timeline content was checked.">
+      <summary><span class="tr-case-id">TIME-01</span><span class="tr-case-title">Pregnancy timeline</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Week-specific timeline content was checked.</p><dl><div><dt>Area</dt><dd>Storage &amp; tracking</dd></div><div><dt>Mapped requirement</dt><dd>REQ-FN-060; 061</dd></div><div><dt>Evidence in report</dt><dd>pp. 43–44</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Usability" data-keywords="lang-01 multilingual switching req-us-001 supported translated screens changed language without restart.">
+      <summary><span class="tr-case-id">LANG-01</span><span class="tr-case-title">Multilingual switching</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Supported translated screens changed language without restart.</p><dl><div><dt>Area</dt><dd>Usability</dd></div><div><dt>Mapped requirement</dt><dd>REQ-US-001</dd></div><div><dt>Evidence in report</dt><dd>pp. 45–46</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Performance" data-keywords="perf-01 mobile launch time req-pf-001 measured 40.87 s for a recorded run against an srs target below 3 s; labelled pass in report, requiring clarification.">
+      <summary><span class="tr-case-id">PERF-01</span><span class="tr-case-title">Mobile launch time</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Measured 40.87 s for a recorded run against an SRS target below 3 s; labelled PASS in report, requiring clarification.</p><dl><div><dt>Area</dt><dd>Performance</dd></div><div><dt>Mapped requirement</dt><dd>REQ-PF-001</dd></div><div><dt>Evidence in report</dt><dd>pp. 47–48</dd></div></dl><p class="tr-case-warning">Evidence requires clarification; see the limitations section below.</p></div>
+    </details>
+<details class="tr-case" data-category="Performance" data-keywords="perf-02 backend api response time req-pf-002 a normal backend response was shown below 2 s.">
+      <summary><span class="tr-case-id">PERF-02</span><span class="tr-case-title">Backend API response time</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>A normal backend response was shown below 2 s.</p><dl><div><dt>Area</dt><dd>Performance</dd></div><div><dt>Mapped requirement</dt><dd>REQ-PF-002</dd></div><div><dt>Evidence in report</dt><dd>pp. 49–50</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Performance" data-keywords="perf-03 database single-record retrieval req-pf-003 recorded sql query execution time: 0.096 ms.">
+      <summary><span class="tr-case-id">PERF-03</span><span class="tr-case-title">Database single-record retrieval</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Recorded SQL query execution time: 0.096 ms.</p><dl><div><dt>Area</dt><dd>Performance</dd></div><div><dt>Mapped requirement</dt><dd>REQ-PF-003</dd></div><div><dt>Evidence in report</dt><dd>pp. 51–52</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Performance" data-keywords="perf-04 notification delivery time req-pf-004 approximately 8 s foreground; 7–12 s background/minimized, compared with a 30 s target.">
+      <summary><span class="tr-case-id">PERF-04</span><span class="tr-case-title">Notification delivery time</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Approximately 8 s foreground; 7–12 s background/minimized, compared with a 30 s target.</p><dl><div><dt>Area</dt><dd>Performance</dd></div><div><dt>Mapped requirement</dt><dd>REQ-PF-004</dd></div><div><dt>Evidence in report</dt><dd>pp. 53–54; 64</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Usability" data-keywords="usab-01 major-feature navigation within 3 taps req-us-003 selected major functions reached within one tap in the recorded demonstration.">
+      <summary><span class="tr-case-id">USAB-01</span><span class="tr-case-title">Major-feature navigation within 3 taps</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Selected major functions reached within one tap in the recorded demonstration.</p><dl><div><dt>Area</dt><dd>Usability</dd></div><div><dt>Mapped requirement</dt><dd>REQ-US-003</dd></div><div><dt>Evidence in report</dt><dd>pp. 55–56</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Usability" data-keywords="usab-02 inline form validation req-us-004 invalid input rejected and corrected input accepted.">
+      <summary><span class="tr-case-id">USAB-02</span><span class="tr-case-title">Inline form validation</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Invalid input rejected and corrected input accepted.</p><dl><div><dt>Area</dt><dd>Usability</dd></div><div><dt>Mapped requirement</dt><dd>REQ-US-004</dd></div><div><dt>Evidence in report</dt><dd>pp. 56–57</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Deployment" data-keywords="dep-01 railway–supabase persistence current architecture deployed backend-to-database connection and persistence verified.">
+      <summary><span class="tr-case-id">DEP-01</span><span class="tr-case-title">Railway–Supabase persistence</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Deployed backend-to-database connection and persistence verified.</p><dl><div><dt>Area</dt><dd>Deployment</dd></div><div><dt>Mapped requirement</dt><dd>Current architecture</dd></div><div><dt>Evidence in report</dt><dd>pp. 58; 64</dd></div></dl></div>
+    </details>
+<details class="tr-case" data-category="Deployment" data-keywords="dep-02 background notification reliability progress report technical challenge repeated background tests delivered within 7–12 s, with no misses recorded across three runs.">
+      <summary><span class="tr-case-id">DEP-02</span><span class="tr-case-title">Background notification reliability</span><span class="tr-status">PASS recorded</span><span class="tr-chevron" aria-hidden="true">⌄</span></summary>
+      <div class="tr-case-body"><p>Repeated background tests delivered within 7–12 s, with no misses recorded across three runs.</p><dl><div><dt>Area</dt><dd>Deployment</dd></div><div><dt>Mapped requirement</dt><dd>Progress Report technical challenge</dd></div><div><dt>Evidence in report</dt><dd>pp. 59–60; 64</dd></div></dl></div>
+    </details></div><p class="tr-empty" id="tr-empty" hidden>No matching test cases found.</p>
+      <p class="tr-small-note">Report traceability and evidence: pp. 71–72. The report uses some overlapping classifications; the category selector groups tests for easier website navigation.</p>
+    </section>
+    <section class="tr-section" id="performance"><div class="tr-heading"><p class="tr-eyebrow">04 / MEASURED PERFORMANCE</p><h2>Performance, with the context retained.</h2><p>Measurements recorded in PERF-01 through PERF-04 and retest records.</p></div>
+      <div class="tr-measures"><article><span>PERF-01 / MOBILE STARTUP</span><strong>40.87 <small>s</small></strong><p>Recorded run; SRS target under 3 s. Marked PASS in the report but contradicts the target.</p></article>
+      <article><span>PERF-02 / NORMAL API REQUEST</span><strong>&lt; 2 <small>s</small></strong><p>Backend response shown below the documented 2-second target.</p></article>
+      <article><span>PERF-03 / DB QUERY</span><strong>0.096 <small>ms</small></strong><p>Recorded <code>SELECT * FROM mother_profiles LIMIT 1</code> query execution.</p></article>
+      <article><span>PERF-04 + DEP-02 / NOTIFICATIONS</span><strong>7–12 <small>s</small></strong><p>Background/minimized delivery across three trials; foreground approximately 8 s. Target under 30 s.</p></article></div>
+    </section>
+    <section class="tr-section" id="bugs"><div class="tr-heading"><p class="tr-eyebrow">05 / DEFECT RESOLUTION</p><h2>Problems found. Fixes documented.</h2><p>Three defects were logged, corrected, and retested (report pp. 67–70).</p></div>
+      <div class="tr-bug-list"><article><span>BUG-01 · AUTH-01</span><h3>Registration / database lookup</h3><p>A 409/unique-result error occurred when checking existing user records. Orphaned foreign-key records were cleaned and repository queries aligned.</p><div class="tr-bug-foot"><span>Retest: PASS</span><span>Report p. 67</span></div></article>
+      <article><span>BUG-02 · SPLASH SCREEN</span><h3>Duplicate branding on launch</h3><p>The splash screen displayed MaathaCare text twice and a white square behind the logo. Duplicate overlays were removed and the logo asset replaced with a transparent version.</p><div class="tr-bug-foot"><span>Retest: PASS</span><span>Report pp. 68–69</span></div></article>
+      <article><span>BUG-03 · CH-01</span><h3>Missing Manrope dependency</h3><p>Metro failed to resolve <code>@expo-google-fonts/manrope</code>. The missing font packages were installed and the Android export succeeded after a cleared build cache.</p><div class="tr-bug-foot"><span>Retest: PASS</span><span>Report p. 70</span></div></article></div>
+    </section>
+    <section class="tr-section" id="limitations"><div class="tr-heading"><p class="tr-eyebrow">06 / REPORTED LIMITATIONS</p><h2>What the results do not establish.</h2><p>A credible engineering record distinguishes an observed result from compliance with every acceptance criterion.</p></div>
+      <div class="tr-issues"><article><span>PERF-01</span><div><h3>Launch timing needs clarification</h3><p>The recorded 40.87-second launch time conflicts with the under-three-second target. Re-measure on the stated build and device; preserve all repeats and the averaging method before claiming target compliance.</p></div></article>
+      <article><span>LOCK-02</span><div><h3>File rejection feedback remains generic</h3><p>Unsupported/oversized uploads are rejected, but the report shows “Upload Failed — An error occurred” rather than a clear reason. The challenge record labels this component FAIL while the test summary lists PASS.</p></div></article>
+      <article><span>AUTOMATION</span><div><h3>No automated run or coverage report</h3><p>Section 4 records zero automated test executions and no coverage report. The documented testing is manual/system, integration, security, performance, usability, regression, and deployment oriented.</p></div></article></div>
+    </section>
+    <section class="tr-section" id="methods"><div class="tr-heading"><p class="tr-eyebrow">07 / METHOD &amp; SOURCE</p><h2>How the team gathered evidence.</h2><p>Testing types and tools named by the report, without assuming undocumented frameworks.</p></div>
+      <div class="tr-methods"><div><strong>Functional and system</strong><p>Registration, role-specific journeys, clinical records, reminders, document upload and tracking.</p></div><div><strong>Integration and deployment</strong><p>Mobile/web interfaces, Railway backend, Supabase persistence and notification delivery.</p></div><div><strong>Security and usability</strong><p>Authentication, role restrictions, form validation, language changes and navigation targets.</p></div><div><strong>Performance and regression</strong><p>Launch/API/query/notification timing and reruns after documented defects.</p></div></div>
+      <div class="tr-source"><strong>Source document</strong><p><em>MaathaCare — System Testing Record &amp; Evidence Template</em>, v1.0, CO2060, 74 pages. Test dates: 24–25 September 2026. Report pp. 2–5, 6–60, 62–74.</p><p>The original report contains screenshots/logs supporting individual test cases. Before publishing the PDF or extracted evidence images, review and redact all personal identifiers, medical data, secret tokens, and internal-only details.</p></div>
+    </section>
+    <footer class="tr-footer"><div><span>MAATHACARE · CO2060 · GROUP 27</span><h2>See the system behind the results.</h2></div><div class="tr-footer-links"><a href="{{ '/architecture/' | relative_url }}">System architecture ↗</a><a href="{{ '/developer/' | relative_url }}">Developer documentation ↗</a><a href="{{ '/manuals/' | relative_url }}">User manuals ↗</a></div></footer>
+  </main>
+</div>
+<script>
+(function () {
+  'use strict';
+  var search = document.getElementById('tr-search');
+  var category = document.getElementById('tr-category');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('.tr-case'));
+  var count = document.getElementById('tr-visible');
+  var empty = document.getElementById('tr-empty');
+  if (!search || !category || !count || !empty) return;
+  function filterCases() {
+    var q = search.value.toLowerCase().trim();
+    var selected = category.value;
+    var visible = 0;
+    cases.forEach(function (item) {
+      var matchesText = !q || item.dataset.keywords.indexOf(q) !== -1;
+      var matchesCategory = selected === 'all' || item.dataset.category === selected;
+      item.hidden = !(matchesText && matchesCategory);
+      if (!item.hidden) visible++;
+    });
+    count.textContent = 'Showing ' + visible + ' of ' + cases.length + ' test cases';
+    empty.hidden = visible !== 0;
+  }
+  search.addEventListener('input', filterCases);
+  category.addEventListener('change', filterCases);
+})();
+</script>
