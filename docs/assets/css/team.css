@@ -1,0 +1,67 @@
+/* MaathaCare — Notion-inspired team page */
+.mt-page {
+  --mt-ink: #302b36;
+  --mt-muted: #706976;
+  --mt-pink: #a94f7b;
+  --mt-line: #eae6eb;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1080px, calc(100vw - 40px));
+  max-width: none;
+  padding: 35px 0 90px;
+  margin: 0;
+  color: var(--mt-ink);
+}
+.mt-page *, .mt-page *::before, .mt-page *::after { box-sizing: border-box; }
+.mt-page a { text-decoration: none; }
+.mt-page a:focus-visible { outline: 3px solid var(--mt-pink); outline-offset: 4px; }
+.mt-page h1, .mt-page h2, .mt-page h3 {
+  color: var(--mt-ink); letter-spacing: -.035em; line-height: 1.2;
+  margin: 0;
+}
+.mt-page p { color: var(--mt-muted); line-height: 1.75; margin: 0; }
+.mt-breadcrumb { display: flex; align-items: center; gap: 12px; color: #928b97; font-size: 13px; }
+.mt-breadcrumb a { color: var(--mt-muted) !important; }
+.mt-breadcrumb a:hover { color: var(--mt-pink) !important; }
+.mt-hero { padding: 90px 0 95px; max-width: 790px; }
+.mt-hero h1 { font-size: clamp(44px, 5.4vw, 74px); letter-spacing: -.065em; }
+.mt-period { color: var(--mt-pink); }
+.mt-hero p { font-size: clamp(16px, 1.7vw, 19px); margin-top: 23px; max-width: 650px; }
+.mt-section { border-top: 1px solid var(--mt-line); padding: 52px 0 72px; }
+.mt-section-heading { margin-bottom: 32px; }
+.mt-section-heading h2 { font-size: clamp(25px, 3vw, 36px); }
+.mt-section-heading p { font-size: 15px; margin-top: 12px; }
+.mt-team-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 38px; row-gap: 0; }
+.mt-member { display: flex; gap: 22px; align-items: flex-start; padding: 29px 0; border-bottom: 1px solid var(--mt-line); min-width: 0; }
+.mt-avatar { flex: 0 0 74px; width: 74px; height: 74px; border-radius: 14px; display: grid; place-items: center; font-size: 21px; font-weight: 650; letter-spacing: -.025em; }
+.mt-avatar-rose { background: #f7eaf0; color: #944766; }
+.mt-avatar-lilac { background: #f1edf8; color: #76628f; }
+.mt-avatar-peach { background: #fbefea; color: #9c6957; }
+.mt-avatar-blue { background: #ecf1f8; color: #54708e; }
+.mt-member-content { min-width: 0; flex: 1; padding-top: 2px; }
+.mt-member h3 { font-size: clamp(17px,1.6vw,21px); overflow-wrap: anywhere; }
+.mt-member .mt-id { font-size: 13px; margin-top: 7px; }
+.mt-email { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--mt-pink) !important; margin-top: 15px; max-width: 100%; overflow-wrap: anywhere; }
+.mt-email span { overflow-wrap: anywhere; }
+.mt-email svg { flex: 0 0 15px; width: 15px; height: 15px; }
+.mt-email:hover { text-decoration: underline; }
+.mt-about > p { max-width: 740px; font-size: 16px; }
+.mt-project-paths { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 30px; }
+.mt-project-paths a { color: var(--mt-ink) !important; background: #faf7fa; border: 1px solid var(--mt-line); border-radius: 8px; font-size: 13px; font-weight: 600; padding: 12px 15px; }
+.mt-project-paths a:hover { border-color: #d7bbca; background: #fcf3f7; }
+.mt-project-paths span { color: var(--mt-pink); margin-left: 5px; }
+.mt-resources { border-top: 1px solid var(--mt-line); }
+.mt-resources a { display: flex; gap: 18px; justify-content: space-between; align-items: center; padding: 21px 0; border-bottom: 1px solid var(--mt-line); color: var(--mt-ink) !important; font-size: 15px; }
+.mt-resources a span:last-child { color: var(--mt-pink); font-size: 21px; }
+.mt-resources a:hover { color: var(--mt-pink) !important; }
+@media (max-width: 720px) {
+  .mt-page { width: calc(100vw - 28px); padding-top: 20px; }
+  .mt-hero { padding: 55px 0 65px; }
+  .mt-section { padding: 40px 0 55px; }
+  .mt-team-grid { grid-template-columns: 1fr; }
+  .mt-member { gap: 16px; padding: 22px 0; }
+  .mt-avatar { flex-basis: 62px; width: 62px; height: 62px; border-radius: 12px; font-size: 18px; }
+  .mt-member h3 { font-size: 19px; }
+}
+@media (prefers-reduced-motion: reduce) { .mt-page * { scroll-behavior: auto !important; } }
