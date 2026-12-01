@@ -1,0 +1,226 @@
+---
+layout: maatha
+title: Developer Guide
+permalink: /developer/
+---
+<link rel="stylesheet" href="{{ '/assets/css/developer.css' | relative_url }}">
+
+<div class="mdocs">
+  <aside class="mdocs-nav" aria-label="Developer documentation sections">
+    <a href="{{ '/' | relative_url }}" class="mdocs-back">← Project overview</a>
+    <p class="mdocs-nav-heading">DEVELOPER GUIDE</p>
+    <a href="#overview">Overview</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#quickstart">Getting started</a>
+    <a href="#structure">Repository structure</a>
+    <a href="#frontend">Mobile &amp; web clients</a>
+    <a href="#backend">Backend &amp; APIs</a>
+    <a href="#database">Database &amp; storage</a>
+    <a href="#auth">Authentication</a>
+    <a href="#notifications">Notifications</a>
+    <a href="#deployment">Deployment</a>
+    <a href="#configuration">Configuration</a>
+    <a href="#testing">Testing &amp; troubleshooting</a>
+    <a href="#security">Security checklist</a>
+    <a href="#references">Source &amp; handover</a>
+    <div class="mdocs-nav-bottom"><a href="{{ '/architecture/' | relative_url }}">Architecture page ↗</a><a href="{{ '/testing/' | relative_url }}">Testing evidence ↗</a><a href="https://github.com/cepdnaclk/e23-co2060-Maathacare" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+  </aside>
+
+  <main class="mdocs-main">
+    <header class="mdocs-hero" id="overview">
+      <p class="mdocs-eyebrow">MAATHACARE / ENGINEERING DOCUMENTATION</p>
+      <h1>Developer Guide<span>.</span></h1>
+      <p class="mdocs-lead">A practical reference for the MaathaCare mobile application, administration portal, Spring Boot backend, Supabase data services, and deployment workflows.</p>
+      <div class="mdocs-actions"><a class="mdocs-action-primary" href="#quickstart">Start developing <span>↗</span></a><a class="mdocs-action-secondary" href="#architecture">Explore architecture ↓</a></div>
+    </header>
+
+    <section class="mdocs-overview-strip" aria-label="Verified technology overview">
+      <div><small>BACKEND</small><strong>Java 21</strong><span>Spring Boot 4.0.5</span></div>
+      <div><small>MOBILE</small><strong>React Native</strong><span>Expo / Expo Router</span></div>
+      <div><small>DATA</small><strong>PostgreSQL</strong><span>Supabase</span></div>
+      <div><small>DEPLOYMENT</small><strong>Railway</strong><span>Separate Vite admin client</span></div>
+    </section>
+
+    <section class="mdocs-section" id="architecture">
+      <p class="mdocs-eyebrow">01 / THE SYSTEM</p>
+      <h2>Architecture at a glance</h2>
+      <p>MaathaCare is a client–server platform. Mother and PHM interfaces run in React Native/Expo; a separate Vite/TypeScript client serves administrative workflows. Both interact with a Spring Boot REST backend, backed by Supabase PostgreSQL.</p>
+      <div class="mdocs-diagram" role="img" aria-label="Mother and PHM React Native clients, and Vite administrative web client, communicate with the Spring Boot API deployed to Railway. The backend uses Supabase PostgreSQL and Supabase Storage, and sends push notifications through Expo Push API. Firebase Admin is configured but direct sending is unverified.">
+        <div class="mdocs-diagram-top"><div><small>MOBILE CLIENT</small><strong>Mother &amp; PHM</strong><span>React Native · Expo Router</span></div><div><small>WEB CLIENT</small><strong>MOH / Admin</strong><span>Vite · TypeScript</span></div></div>
+        <div class="mdocs-diagram-connector"><span>HTTPS · REST · JWT where implemented</span></div>
+        <div class="mdocs-diagram-server"><small>APPLICATION LAYER · RAILWAY</small><strong>Spring Boot REST Backend</strong><span>Controllers → Services → Repositories · JPA/Hibernate</span></div>
+        <div class="mdocs-diagram-connector"><span>Persistence &amp; integrations</span></div>
+        <div class="mdocs-diagram-bottom"><div><small>RELATIONAL DATA</small><strong>Supabase PostgreSQL</strong></div><div><small>DOCUMENTS</small><strong>Supabase Storage</strong><span>Reported in Progress Report</span></div><div><small>PUSH SENDER</small><strong>Expo Push API</strong><span>Verified backend send path</span></div></div>
+      </div>
+      <div class="mdocs-note"><strong>Verification boundary</strong><p>The guide confirms Firebase Admin SDK initialization, but does not verify a direct Firebase send call. Do not substitute “FCM delivery verified” for the observed Expo notification sender.</p></div>
+      <div class="mdocs-link-row"><a href="{{ '/architecture/' | relative_url }}">See the detailed system architecture <span>↗</span></a></div>
+    </section>
+
+    <section class="mdocs-section" id="quickstart">
+      <p class="mdocs-eyebrow">02 / LOCAL DEVELOPMENT</p>
+      <h2>Getting started</h2>
+      <p>These are the commands explicitly documented by the team. Configure a development database and obtain credentials through secure channels before running the applications.</p>
+      <div class="mdocs-tools"><div><strong>Java 21</strong><small>Backend runtime</small></div><div><strong>Maven</strong><small>Backend build</small></div><div><strong>Node / npm</strong><small>Exact version not verified</small></div><div><strong>Expo / EAS</strong><small>Mobile workflow</small></div></div>
+      <h3>1. Clone the repository</h3>
+      <pre><code>git clone https://github.com/cepdnaclk/e23-co2060-Maathacare.git
+cd e23-co2060-Maathacare</code></pre>
+      <h3>2. Prepare the backend</h3>
+      <p>Use Java 21, configure the current database and required secrets, and verify the Maven project under <code>code/Backend/</code>. The source guide documents <code>mvn test</code>, but does not verify an exact project-specific local backend launch command.</p>
+      <pre><code>cd code/Backend
+mvn test</code></pre>
+      <h3>3. Start the mobile frontend</h3>
+      <p>Set the intended backend in <code>constants/apiConfig.ts</code>. On a physical phone, <code>localhost</code> refers to the phone—not your development PC.</p>
+      <pre><code>cd code/Frontend/MaathaCare-Frontend
+npm install
+npx expo start -c</code></pre>
+      <h3>4. Start the web admin client</h3>
+      <p>Configure <code>VITE_API_URL</code> before login. Without it, the documented development fallback may use <code>http://localhost:8080</code>.</p>
+      <pre><code>cd maathacare-web-admin
+npm install
+npm run dev</code></pre>
+      <div class="mdocs-note"><strong>Verify the entire connection</strong><p>Client request → intended backend URL → Spring Boot logs → Supabase write/read → persisted read-back. Use synthetic or non-sensitive test data.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="structure">
+      <p class="mdocs-eyebrow">03 / SOURCE ORGANIZATION</p>
+      <h2>Repository structure</h2>
+      <p>The paths below are from the uploaded guide, not a proposed reorganization.</p>
+      <pre><code>e23-co2060-Maathacare/
+├── code/
+│   ├── Backend/
+│   │   ├── pom.xml
+│   │   ├── Dockerfile
+│   │   └── src/main/java/com/Maathacare/Backend/
+│   │       ├── config/
+│   │       ├── controller/
+│   │       ├── dto/
+│   │       ├── model/entity/
+│   │       ├── model/enums/
+│   │       ├── repository/
+│   │       ├── security/
+│   │       └── service/
+│   └── Frontend/MaathaCare-Frontend/
+│       ├── app/      # Expo Router screens
+│       ├── components/
+│       ├── constants/
+│       ├── locales/
+│       ├── services/
+│       ├── android/
+│       ├── app.json
+│       ├── eas.json
+│       └── package.json
+├── maathacare-web-admin/
+├── docs/
+└── README.md</code></pre>
+      <div class="mdocs-two-col"><div><h3>Backend packages</h3><p><strong>Controller</strong> handles HTTP requests; <strong>service</strong> holds business and external-service logic; <strong>repository</strong> provides Spring Data JPA access; <strong>DTOs</strong> describe request/response payloads.</p></div><div><h3>Frontend directories</h3><p><strong>app/</strong> defines file-based routes; <strong>constants/</strong> contains shared API configuration; <strong>services/</strong> holds helpers such as push-token synchronization; <strong>locales/</strong> contains translations.</p></div></div>
+    </section>
+
+    <section class="mdocs-section" id="frontend">
+      <p class="mdocs-eyebrow">04 / CLIENT DEVELOPMENT</p>
+      <h2>Mobile and admin clients</h2>
+      <div class="mdocs-feature-rows"><div><span>01</span><div><h3>Expo Router and navigation</h3><p>Mother users route to <code>/(tabs)</code>; PHM users route to <code>/phm/phm_dashboard</code>. The mobile ADMIN route is commented in the documented gateway; administration uses the separate web client.</p></div></div><div><span>02</span><div><h3>Session and API calls</h3><p>AsyncStorage holds session values such as <code>userToken</code>, <code>userRole</code> and <code>userId</code>. Axios is used for HTTP requests through the central <code>API_BASE_URL</code>. The guide recommends deriving canonical identity from the token rather than stale local identifiers.</p></div></div><div><span>03</span><div><h3>Core Mother workflows</h3><p>Dashboard and profile, registration, pregnancy timeline, Kick Counter (one-hour session and week-26 gate), symptom history, Digital Health Locker, and notification registration.</p></div></div><div><span>04</span><div><h3>PHM and administrator workflows</h3><p>PHM screens support assigned mothers, appointments and records. The Vite admin client contains login, PHM workforce/registration, mother/area views and evolving analytics.</p></div></div><div><span>05</span><div><h3>Multilingual support</h3><p><code>react-i18next</code>, locale resources and a <code>LanguageSwitcher</code> are present; full translation coverage is not verified.</p></div></div></div>
+      <div class="mdocs-note"><strong>Frontend compatibility</strong><p>The report observes Expo SDK 54.0.0, but does not verify a specific current React Native or Node.js version. Check the actual <code>package.json</code> and lockfile before installing or upgrading native packages.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="backend">
+      <p class="mdocs-eyebrow">05 / SERVER DEVELOPMENT</p>
+      <h2>Backend and API reference</h2>
+      <p>The verified backend uses Spring Boot, Java, JPA/Hibernate, layered controllers/services/repositories, and role values <code>MOTHER</code>, <code>PHM</code>, and <code>ADMIN</code>.</p>
+      <div class="mdocs-api" role="table" aria-label="Verified API examples"><div class="mdocs-api-head" role="row"><span>METHOD</span><span>VERIFIED PATH</span><span>PURPOSE</span></div>
+        <div role="row"><b class="mdocs-method">POST</b><code>/api/users/register</code><span>Mother registration</span></div>
+        <div role="row"><b class="mdocs-method">POST</b><code>/api/users/login</code><span>Mother login</span></div>
+        <div role="row"><b class="mdocs-method">POST</b><code>/api/users/staff/login</code><span>Staff login</span></div>
+        <div role="row"><b class="mdocs-method-put">PUT</b><code>/api/users/{userId}/push-token</code><span>Update Expo push token</span></div>
+        <div role="row"><b class="mdocs-method-get">GET</b><code>/api/mothers/profile/{userId}</code><span>Retrieve Mother profile</span></div>
+        <div role="row"><b class="mdocs-method">POST</b><code>/api/mothers/kicks</code><span>Save kick count</span></div>
+        <div role="row"><b class="mdocs-method-get">GET</b><code>/api/mothers/kicks/history</code><span>Retrieve kick history</span></div>
+        <div role="row"><b class="mdocs-method-get">GET</b><code>/api/locations/gn-divisions?mohArea=...</code><span>GN Division options</span></div>
+      </div>
+      <details class="mdocs-expand"><summary>Other inspected API and development routes</summary><div><p><code>POST /api/users/change-password</code> is described in the guide. The guide also identified development-only <code>GET /api/users/admin/setup</code> and <code>GET /api/users/staff/create-test</code>. These routes should be removed or strongly restricted before production use; do not publish credentials or use them as normal registration flows.</p></div></details>
+      <div class="mdocs-note"><strong>Do not fabricate endpoint contracts</strong><p>Only the <code>/api/appointments</code> base route was confirmed for appointments; the guide did not verify all method-level appointment, locker, symptom, supplement or analytics paths.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="database">
+      <p class="mdocs-eyebrow">06 / PERSISTENCE</p>
+      <h2>Database and document storage</h2>
+      <p>The current backend connects to Supabase-hosted PostgreSQL. The guide verifies Mother and PHM profile entity source and reports symptom, kick and medical-record structures in the project's progress documentation.</p>
+      <div class="mdocs-two-col"><div class="mdocs-panel"><small>RELATIONAL DATA</small><h3>Supabase PostgreSQL</h3><p>Users, role-specific profiles, PHM assignment, clinic and longitudinal records. Deployed logs reported PostgreSQL 17.6.</p></div><div class="mdocs-panel"><small>MEDIA</small><h3>Supabase Storage</h3><p>The Progress Report documents the move from planned Firebase Storage to Supabase Storage for the Digital Health Locker. The exact upload endpoints and policies were not fully inspected.</p></div></div>
+      <h3>Registration cardinality is important</h3><p>The guide describes a defect where PHM lookup by GN Division assumed a unique row even though several PHMs may share a division. The documented corrective direction is to return a collection, define an authorized assignment rule and make registration transactional to avoid orphan users.</p>
+      <div class="mdocs-note"><strong>Document uploads</strong><p>The SRS specifies PDF, JPEG and PNG formats with a 10 MB maximum. These are specification values; server-side validation and storage-policy enforcement require verification.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="auth">
+      <p class="mdocs-eyebrow">07 / IDENTITY</p>
+      <h2>Authentication and authorization</h2>
+      <p>The mobile client stores a token/role after login. Verified source attaches Bearer authentication to some Mother profile and kick-related calls. Spring Security <code>PasswordEncoder</code> is used for password checks.</p>
+      <div class="mdocs-sequence"><div><span>1</span><strong>Login</strong><small>Mother or staff credentials</small></div><div><span>2</span><strong>Token</strong><small>Backend response / stored session</small></div><div><span>3</span><strong>Request</strong><small>Bearer token where implemented</small></div><div><span>4</span><strong>Validation</strong><small>Backend access to authorized data</small></div></div>
+      <div class="mdocs-warning"><strong>Security review is still required</strong><p>The guide does not verify the entire Spring Security filter chain or every endpoint's authorization rules. Logs showed a generated default development security password; production configuration must be inspected. UI role routing alone is not proof of server-side access control.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="notifications">
+      <p class="mdocs-eyebrow">08 / MESSAGING</p>
+      <h2>Push notifications</h2>
+      <p><code>ExpoNotificationService</code> is the directly verified sender. It posts an Expo push token, title and body to Expo's push endpoint using <code>RestTemplate</code>.</p>
+      <pre><code>POST https://exp.host/--/api/v2/push/send
+
+{
+  "to": "ExponentPushToken[...]",
+  "title": "...",
+  "body": "..."
+}</code></pre>
+      <div class="mdocs-feature-rows"><div><span>01</span><div><h3>Device registration</h3><p>Permission → Android notification channel → Expo token generation → backend token synchronization.</p></div></div><div><span>02</span><div><h3>Backend persistence</h3><p>The verified push-token update route stores or associates the device token.</p></div></div><div><span>03</span><div><h3>Delivery verification</h3><p>Check scheduler eligibility, Expo send response, and receipt on the device independently.</p></div></div></div>
+      <div class="mdocs-note"><strong>Firebase/FCM versus Expo</strong><p>Firebase Admin is configured, but direct Firebase sending and SMS sending are not verified. The SRS's 24-hour and 2-hour appointment reminder offsets must not be assumed to be the current scheduler behavior.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="deployment">
+      <p class="mdocs-eyebrow">09 / RELEASE</p>
+      <h2>Deployment and builds</h2>
+      <h3>Railway backend</h3>
+      <ol class="mdocs-steps"><li>Connect the team repository or authorized fork to Railway.</li><li>Set Railway's Root Directory to <code>/code/Backend/</code>.</li><li>Use a Docker build with Java 21 for build and runtime.</li><li>Configure credentials using Railway Variables, not Git commits.</li><li>Deploy and confirm Hikari/JPA initialization, Tomcat startup and application readiness in logs.</li><li>Configure the public HTTPS domain and update client API URLs.</li></ol>
+      <div class="mdocs-note"><strong>Public versus internal port</strong><p>The documented backend starts on internal port <code>8080</code>. Clients should use Railway's public HTTPS domain without appending <code>:8080</code>.</p></div>
+      <h3>Mobile Android build</h3><p>The guide records this preview build command as attempted, not verified as successfully completed in every environment.</p>
+      <pre><code>cd code/Frontend/MaathaCare-Frontend
+npx eas-cli@latest build -p android --profile preview</code></pre>
+      <h3>Admin web deployment</h3><p>Build and deployment depend on the separate Vite application's configuration. Set <code>VITE_API_URL</code> to the deployed backend base URL to avoid the localhost fallback.</p>
+    </section>
+
+    <section class="mdocs-section" id="configuration">
+      <p class="mdocs-eyebrow">10 / ENVIRONMENT</p>
+      <h2>Configuration reference</h2>
+      <p>These are setting names documented in the guide. Values shown here are descriptions, never actual credentials.</p>
+      <div class="mdocs-config"><div><code>DATABASE_USERNAME</code><span>Supabase pooler username, format <code>postgres.&lt;project-ref&gt;</code></span></div><div><code>DATABASE_PASSWORD</code><span>Supabase database credential</span></div><div><code>FIREBASE_SERVICE_ACCOUNT_JSON</code><span>Firebase Admin SDK initialization</span></div><div><code>VITE_API_URL</code><span>Admin web backend base URL</span></div><div><code>API_BASE_URL</code><span>Mobile constant in <code>constants/apiConfig.ts</code> (not necessarily an OS environment variable)</span></div><div><code>SUPABASE_S3_*</code><span>Conditional: only where current backend configuration references these keys</span></div><div><code>DATABASE_URL</code><span>Not part of the documented Railway handover; use only if backend properties explicitly read it</span></div></div>
+      <div class="mdocs-warning"><strong>Never publish secrets</strong><p>Do not add service-account JSON, database passwords, storage access keys or JWT secrets to this public documentation, source files, screenshots or browser bundles.</p></div>
+    </section>
+
+    <section class="mdocs-section" id="testing">
+      <p class="mdocs-eyebrow">11 / VALIDATION</p>
+      <h2>Testing and troubleshooting</h2>
+      <p>Use the separate Testing &amp; Results page for recorded outcomes. The development guide documents manual/device and integration debugging; it does not establish complete automated coverage.</p>
+      <div class="mdocs-troubleshoot">
+        <details><summary>Expo or native-module version conflicts</summary><p>Align installed native modules with the selected Expo SDK. The guide records <code>npx expo install --fix</code> as a compatibility repair. Avoid installing arbitrary latest native packages.</p></details>
+        <details><summary>Phone cannot connect to the backend</summary><p>Confirm <code>API_BASE_URL</code>. The phone's <code>localhost</code> is not the development computer. Prefer the intended public HTTPS service or a reachable development host.</p></details>
+        <details><summary>Railway tries to build the wrong application</summary><p>Set the service Root Directory to <code>/code/Backend/</code>. This distinguishes the Java backend from the repository's frontend projects.</p></details>
+        <details><summary>Java release version 21 is not supported</summary><p>Update the build toolchain and Docker stages to Java 21, matching the guide's deployed baseline.</p></details>
+        <details><summary>Supabase pooler fails to authenticate</summary><p>Check the <code>postgres.&lt;project-ref&gt;</code> pooler username format and secure database credentials. Check runtime logs without exposing secrets.</p></details>
+        <details><summary>Registration says “Query did not return a unique result”</summary><p>The report traces this to multiple PHMs matching the same GN Division while a repository query expected one result. Return a collection and define a valid transactional assignment process.</p></details>
+        <details><summary>Notification arrives inconsistently</summary><p>Check device permission, token generation, backend synchronization, stored token, scheduler eligibility, Expo response and actual device receipt as separate steps.</p></details>
+      </div>
+      <div class="mdocs-link-row"><a href="{{ '/testing/' | relative_url }}">Explore Testing &amp; Results <span>↗</span></a></div>
+    </section>
+
+    <section class="mdocs-section" id="security">
+      <p class="mdocs-eyebrow">12 / RESPONSIBLE ENGINEERING</p>
+      <h2>Security checklist</h2>
+      <p>The guide explicitly identifies these as risks or controls requiring further verification, not production certifications.</p>
+      <div class="mdocs-checks"><label><input type="checkbox" disabled> Review Spring Security filter-chain and endpoint-level role checks</label><label><input type="checkbox" disabled> Remove or restrict setup and test-staff endpoints</label><label><input type="checkbox" disabled> Restrict overly broad CORS configuration</label><label><input type="checkbox" disabled> Replace predictable staff initial credentials with a secure process</label><label><input type="checkbox" disabled> Review AsyncStorage/localStorage token exposure risks</label><label><input type="checkbox" disabled> Verify Supabase Storage policies and file-validation controls</label><label><input type="checkbox" disabled> Confirm PHM assignment cardinality and transaction safety</label><label><input type="checkbox" disabled> Use synthetic data in test evidence and screenshots</label></div>
+      <p class="mdocs-muted">Unchecked items are review tasks, not evidence that every control is absent. OTP, rate limiting, audit logging and file malware scanning are SRS requirements whose implementation was not verified by the guide.</p>
+    </section>
+
+    <section class="mdocs-section mdocs-sources" id="references">
+      <p class="mdocs-eyebrow">SOURCE &amp; HANDOVER</p>
+      <h2>Documentation basis</h2>
+      <div class="mdocs-link-row"><a href="https://github.com/cepdnaclk/e23-co2060-Maathacare" target="_blank" rel="noopener noreferrer">Open the project repository <span>↗</span></a><a href="{{ '/manuals/' | relative_url }}">User Manuals <span>↗</span></a></div>
+      <p class="mdocs-muted">Implementation status is as described in the uploaded guide. Check current source and deployment logs before treating version numbers, routes, security behavior or build outcomes as current production guarantees.</p>
+    </section>
+  </main>
+</div>
