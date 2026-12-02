@@ -473,3 +473,102 @@
     transition: none;
   }
 }
+
+/* ========================================
+   MAATHACARE NAVBAR LOGO
+   ======================================== */
+
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+/* Replace the old pink heart container */
+.site-header .brand-mark {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Official MaathaCare symbol */
+.site-header .brand-logo {
+  display: block;
+
+  width: 52px;
+  height: 52px;
+
+  max-width: none;
+  object-fit: contain;
+
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Text beside the logo */
+.site-header .brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  color: #273149;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.site-header .brand-text small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #657185;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Mobile adjustments */
+@media (max-width: 680px) {
+
+  .site-header .brand {
+    gap: 8px;
+  }
+
+  .site-header .brand-mark {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .site-header .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .site-header .brand-text {
+    font-size: 16px;
+  }
+
+  .site-header .brand-text small {
+    font-size: 10px;
+  }
+}
+
